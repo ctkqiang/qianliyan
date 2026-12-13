@@ -52,7 +52,7 @@ jobs:
             (cd dist && zip -q "${out}.zip" "${out}${ext}" && rm "${out}${ext}")
           fi
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: release-${{ matrix.os }}-${{ matrix.arch }}
           path: dist/*
