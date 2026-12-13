@@ -1,0 +1,1699 @@
+[
+ {
+  "id": "caltrans-d1-us101eureka5thrstreetlookingnorth",
+  "name": "US-101 : Eureka / 5th \u0026 R Street - Looking North (C034)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.8038,
+  "lon": -124.1534,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101eureka5thrstreetlookingnorth.htm",
+  "live": true
+ },
+ {
+  "id": "caltrans-d1-us101eureka5thvlookings",
+  "name": "US-101: Eureka / 5th \u0026 V - Looking South",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.8038,
+  "lon": -124.1492,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101eureka5thvlookings.htm",
+  "live": true
+ },
+ {
+  "id": "worldcams-france-ile-rousse-port",
+  "name": "Port of L'Ile-Rousse",
+  "city": "ile rousse",
+  "provider": "WorldCams",
+  "lat": 42.6422,
+  "lon": 8.9372,
+  "url": "https://worldcams.tv/france/ile-rousse/port",
+  "live": true
+ },
+ {
+  "id": "worldcams-indonesia-sanur-bali-barber",
+  "name": "Bali Barber",
+  "city": "sanur",
+  "provider": "WorldCams",
+  "lat": -8.6969,
+  "lon": 115.2633,
+  "url": "https://worldcams.tv/indonesia/sanur/bali-barber",
+  "live": true
+ },
+ {
+  "id": "worldcams-netherlands-maastricht-city-views",
+  "name": "Maastricht City Views",
+  "city": "maastricht",
+  "provider": "WorldCams",
+  "lat": 50.8494,
+  "lon": 5.6877,
+  "url": "https://worldcams.tv/netherlands/maastricht/city-views",
+  "live": true
+ },
+ {
+  "id": "worldcams-norway-finse-railroad-station",
+  "name": "Finse Railroad Station",
+  "city": "finse",
+  "provider": "WorldCams",
+  "lat": 60.6017,
+  "lon": 7.5039,
+  "url": "https://worldcams.tv/norway/finse/railroad-station",
+  "live": true
+ },
+ {
+  "id": "worldcams-poland-kolobrzeg-lighthouse",
+  "name": "Kolobrzeg Lighthouse",
+  "city": "kolobrzeg",
+  "provider": "WorldCams",
+  "lat": 54.1864,
+  "lon": 15.5542,
+  "url": "https://worldcams.tv/poland/kolobrzeg/lighthouse",
+  "live": true
+ },
+ {
+  "id": "worldcams-poland-krakow-city-views",
+  "name": "Krakow City Views",
+  "city": "krakow",
+  "provider": "WorldCams",
+  "lat": 50.0619,
+  "lon": 19.9368,
+  "url": "https://worldcams.tv/poland/krakow/city-views",
+  "live": true
+ },
+ {
+  "id": "worldcams-poland-lodz-airport",
+  "name": "Lodz Airport",
+  "city": "lodz",
+  "provider": "WorldCams",
+  "lat": 51.7197,
+  "lon": 19.3908,
+  "url": "https://worldcams.tv/poland/lodz/airport",
+  "live": true
+ },
+ {
+  "id": "worldcams-poland-warsaw-city-views",
+  "name": "Warsaw City Views",
+  "city": "warsaw",
+  "provider": "WorldCams",
+  "lat": 52.2477,
+  "lon": 21.0138,
+  "url": "https://worldcams.tv/poland/warsaw/city-views",
+  "live": true
+ },
+ {
+  "id": "worldcams-serbia-belgrade-city-views",
+  "name": "Belgrade City Views",
+  "city": "belgrade",
+  "provider": "WorldCams",
+  "lat": 44.8162,
+  "lon": 20.4604,
+  "url": "https://worldcams.tv/serbia/belgrade/city-views",
+  "live": true
+ },
+ {
+  "id": "worldcams-spain-benidorm-beach",
+  "name": "Benidorm Beach",
+  "city": "benidorm",
+  "provider": "WorldCams",
+  "lat": 38.5314,
+  "lon": -0.1616,
+  "url": "https://worldcams.tv/spain/benidorm/beach",
+  "live": true
+ },
+ {
+  "id": "worldcams-switzerland-geneva-fountain-jet-d-eau",
+  "name": "Fountain Jet d'Eau",
+  "city": "geneva",
+  "provider": "WorldCams",
+  "lat": 46.2074,
+  "lon": 6.1559,
+  "url": "https://worldcams.tv/switzerland/geneva/fountain-jet-d-eau",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-kingdom-dawlish-marine-parade",
+  "name": "Dawlish: Marine Parade",
+  "city": "dawlish",
+  "provider": "WorldCams",
+  "lat": 50.5786,
+  "lon": -3.4669,
+  "url": "https://worldcams.tv/united-kingdom/dawlish/marine-parade",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-kingdom-looe-harbour",
+  "name": "Looe Harbour",
+  "city": "looe",
+  "provider": "WorldCams",
+  "lat": 50.3547,
+  "lon": -4.4547,
+  "url": "https://worldcams.tv/united-kingdom/looe/harbour",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-kingdom-manchester-barton-aerodrome",
+  "name": "Manchester Barton Aerodrome",
+  "city": "manchester",
+  "provider": "WorldCams",
+  "lat": 53.4679,
+  "lon": -2.3931,
+  "url": "https://worldcams.tv/united-kingdom/manchester/barton-aerodrome",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-kingdom-st-ives-harbour",
+  "name": "St. Ives Harbour",
+  "city": "st ives",
+  "provider": "WorldCams",
+  "lat": 50.2152,
+  "lon": -5.4782,
+  "url": "https://worldcams.tv/united-kingdom/st-ives/harbour",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-kingdom-swanage-lifeboat-station",
+  "name": "Swanage Lifeboat Station",
+  "city": "swanage",
+  "provider": "WorldCams",
+  "lat": 50.6072,
+  "lon": -1.9467,
+  "url": "https://worldcams.tv/united-kingdom/swanage/lifeboat-station",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-kingdom-thirsk-market-place",
+  "name": "Thirsk: Market Place",
+  "city": "thirsk",
+  "provider": "WorldCams",
+  "lat": 54.2325,
+  "lon": -1.3428,
+  "url": "https://worldcams.tv/united-kingdom/thirsk/market-place",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-great-smoky-mountains-bryson-city",
+  "name": "Bryson City",
+  "city": "great smoky mountains",
+  "provider": "WorldCams",
+  "lat": 35.4309,
+  "lon": -83.4474,
+  "url": "https://worldcams.tv/united-states/great-smoky-mountains/bryson-city",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-hilton-head-island-palmetto-dunes-resort",
+  "name": "Palmetto Dunes Resort",
+  "city": "hilton head island",
+  "provider": "WorldCams",
+  "lat": 41.3646,
+  "lon": -71.6261,
+  "url": "https://worldcams.tv/united-states/hilton-head-island/palmetto-dunes-resort",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-key-west-green-parrot-bar",
+  "name": "Green Parrot Bar",
+  "city": "key west",
+  "provider": "WorldCams",
+  "lat": 24.5541,
+  "lon": -81.803,
+  "url": "https://worldcams.tv/united-states/key-west/green-parrot-bar",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-marblehead-lighthouse",
+  "name": "Marblehead Lighthouse",
+  "city": "marblehead",
+  "provider": "WorldCams",
+  "lat": 41.5363,
+  "lon": -82.7122,
+  "url": "https://worldcams.tv/united-states/marblehead/lighthouse",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-mariposa-yosemite-national-park",
+  "name": "Yosemite National Park",
+  "city": "mariposa",
+  "provider": "WorldCams",
+  "lat": 37.7459,
+  "lon": -119.5332,
+  "url": "https://worldcams.tv/united-states/mariposa/yosemite-national-park",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-myrtle-beach-riptydz-bar",
+  "name": "RipTydz Oceanfront Grille \u0026 Rooftop Bar",
+  "city": "myrtle beach",
+  "provider": "WorldCams",
+  "lat": 33.6949,
+  "lon": -78.8761,
+  "url": "https://worldcams.tv/united-states/myrtle-beach/riptydz-bar",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-nantahala-river",
+  "name": "Nantahala River",
+  "city": "nantahala river",
+  "provider": "WorldCams",
+  "lat": 35.3313,
+  "lon": -83.5917,
+  "url": "https://worldcams.tv/united-states/nantahala-river",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-ocean-city-fish-tales-bar",
+  "name": "Fish Tales Bar",
+  "city": "ocean city",
+  "provider": "WorldCams",
+  "lat": 38.3515,
+  "lon": -75.0784,
+  "url": "https://worldcams.tv/united-states/ocean-city/fish-tales-bar",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-pensacola-beach-peg-leg-petes-bar",
+  "name": "Peg Leg Pete's Bar",
+  "city": "pensacola beach",
+  "provider": "WorldCams",
+  "lat": 30.3282,
+  "lon": -87.1644,
+  "url": "https://worldcams.tv/united-states/pensacola-beach/peg-leg-petes-bar",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-san-diego-zoo-apes",
+  "name": "San Diego Zoo: Apes",
+  "city": "san diego",
+  "provider": "WorldCams",
+  "lat": 32.7353,
+  "lon": -117.149,
+  "url": "https://worldcams.tv/united-states/san-diego/zoo-apes",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-san-diego-zoo-elephants",
+  "name": "San Diego Zoo: Elephants",
+  "city": "san diego",
+  "provider": "WorldCams",
+  "lat": 33.0964,
+  "lon": -117.0022,
+  "url": "https://worldcams.tv/united-states/san-diego/zoo-elephants",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-savannah-city-views",
+  "name": "Savannah City Views",
+  "city": "savannah",
+  "provider": "WorldCams",
+  "lat": 32.0808,
+  "lon": -81.0945,
+  "url": "https://worldcams.tv/united-states/savannah/city-views",
+  "live": true
+ },
+ {
+  "id": "worldcams-united-states-washington-united-states-capitol",
+  "name": "United States Capitol",
+  "city": "washington",
+  "provider": "WorldCams",
+  "lat": 38.8899,
+  "lon": -77.0092,
+  "url": "https://worldcams.tv/united-states/washington/united-states-capitol",
+  "live": true
+ },
+ {
+  "id": "worldcams-croatia-dubrovnik-stradun",
+  "name": "Dubrovnik Stradun Live Feed",
+  "city": "Dubrovnik",
+  "provider": "WorldCams",
+  "lat": 42.6414,
+  "lon": 18.109,
+  "live": true
+ },
+ {
+  "id": "worldcams-germany-dusseldorf-airport",
+  "name": "Dusseldorf Airport Live Feed",
+  "city": "Dusseldorf",
+  "provider": "WorldCams",
+  "lat": 51.2785,
+  "lon": 6.7682,
+  "live": true
+ },
+ {
+  "id": "worldcams-germany-hamburg-airport",
+  "name": "Hamburg Airport Live Feed",
+  "city": "Hamburg",
+  "provider": "WorldCams",
+  "lat": 53.6336,
+  "lon": 9.9974,
+  "live": true
+ },
+ {
+  "id": "worldcams-france-nancy-place-stanislas",
+  "name": "Nancy Place Stanislas Live",
+  "city": "Nancy",
+  "provider": "WorldCams",
+  "lat": 48.6936,
+  "lon": 6.1832,
+  "live": true
+ },
+ {
+  "id": "worldcams-barbados-barbados-beaches",
+  "name": "Barbados Carlisle Bay Beach",
+  "city": "Barbados",
+  "provider": "WorldCams",
+  "lat": 13.0883,
+  "lon": -59.6147,
+  "live": true
+ },
+ {
+  "id": "worldcams-canada-mississauga-celebration-square",
+  "name": "Mississauga Celebration Square",
+  "city": "Mississauga",
+  "provider": "WorldCams",
+  "lat": 43.5881,
+  "lon": -79.643,
+  "live": true
+ },
+ {
+  "id": "tfl-JamCams_00002.00865",
+  "name": "A406 Billet Upass E",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.6007,
+  "lon": -0.0159,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00002.00865.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.02151",
+  "name": "Romford Rd / Tennyson Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5421,
+  "lon": 0.0052,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.02151.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.07450",
+  "name": "Piccadilly Circus",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5096,
+  "lon": -0.1348,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.07450.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.03675",
+  "name": "Blackheath Rd/Greenwich High Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4742,
+  "lon": -0.0207,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03675.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.09747",
+  "name": "Edgware Way / Broadfields Ave",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.6216,
+  "lon": -0.2738,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.09747.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.06600",
+  "name": "Cromwell Rd/Earls Court Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4946,
+  "lon": -0.1957,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.06600.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.03758",
+  "name": "A205 Tulse Hill/ Thurlow Park Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.441,
+  "lon": -0.1063,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03758.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00002.00635",
+  "name": "Ferry Lane",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5119,
+  "lon": 0.1838,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00002.00635.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.04568",
+  "name": "A23 Purley Way/Edgehill Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.3456,
+  "lon": -0.1143,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04568.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.07929",
+  "name": "A41 Hendon Way/Cricklewood Lane",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5613,
+  "lon": -0.2035,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.07929.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.04653",
+  "name": "A24 South of Trevelyan Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.424,
+  "lon": -0.1719,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04653.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.03819",
+  "name": "A21 London Rd/Tweedy Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4089,
+  "lon": 0.0109,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03819.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00002.00268",
+  "name": "A2 Riefld/Rochstr",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4579,
+  "lon": 0.0801,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00002.00268.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.01429",
+  "name": "Grt Cambridge Rd/Bullsmore Ln",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.6799,
+  "lon": -0.0514,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.01429.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.03751",
+  "name": "A205 Brownhill Rd/Plassey Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4459,
+  "lon": -0.0172,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03751.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.01601",
+  "name": "Lwr Clapton/Powerscroft",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5526,
+  "lon": -0.0527,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.01601.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.06692",
+  "name": "Uxbridge Rd/Park View Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5106,
+  "lon": -0.3709,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.06692.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.06506",
+  "name": "A4 West of Sipson Road",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4814,
+  "lon": -0.451,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.06506.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.07311",
+  "name": "Hanger Lane",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5317,
+  "lon": -0.2926,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.07311.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00002.00853",
+  "name": "M11/A406 N/Bnd 109A",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5845,
+  "lon": 0.0397,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00002.00853.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.06738",
+  "name": "A312 Hampton Rd York Way",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4374,
+  "lon": -0.3807,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.06738.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.03721",
+  "name": "Court Rd/Sidcup Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4391,
+  "lon": 0.0501,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.03721.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.06730",
+  "name": "London Rd/Arragon Rd",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4496,
+  "lon": -0.3303,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.06730.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.02414",
+  "name": "A12 Eastern Av/Beehive Lane",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5764,
+  "lon": 0.0606,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.02414.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.04880",
+  "name": "Leatherhead Rd/Fairoak Lane",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.3419,
+  "lon": -0.3179,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.04880.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.02431",
+  "name": "A12 Eastern Ave/Heath Drive",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5955,
+  "lon": 0.1964,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.02431.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00002.00332",
+  "name": "A2 Black Prince",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.4482,
+  "lon": 0.1527,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00002.00332.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.07320",
+  "name": "A40 Western Ave/Long Lane",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5544,
+  "lon": -0.4477,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.07320.jpg"
+ },
+ {
+  "id": "tfl-JamCams_00001.07328",
+  "name": "Western Ave/Swakeleys RB",
+  "city": "London",
+  "provider": "TfL JamCams",
+  "lat": 51.5591,
+  "lon": -0.4698,
+  "url": "https://s3-eu-west-1.amazonaws.com/jamcams.tfl.gov.uk/00001.07328.jpg"
+ },
+ {
+  "id": "caltrans-d1-sr20atsr1lookingeast",
+  "name": "SR-20 : At SR-1 - Looking East (C020)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.42,
+  "lon": -123.8078,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr20atsr1lookingeast.htm"
+ },
+ {
+  "id": "caltrans-d1-sr20westofus101lookingeast",
+  "name": "SR-20 : West Of US-101 - Looking East (C007)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.4058,
+  "lon": -123.3691,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr20westofus101lookingeast.htm"
+ },
+ {
+  "id": "caltrans-d1-sr20eastofus101lookingeast",
+  "name": "SR-20 : East Of US-101 - Looking East (C006)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.2378,
+  "lon": -123.1671,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr20eastofus101lookingeast.htm"
+ },
+ {
+  "id": "caltrans-d1-sr20westofsr29lookingeast",
+  "name": "SR-20 : West Of SR-29 - Looking East (C009)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.1672,
+  "lon": -122.9298,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr20westofsr29lookingeast.htm"
+ },
+ {
+  "id": "caltrans-d1-us101northofsr20lookingnorth",
+  "name": "US-101 : North Of SR-20 - Looking North (C001)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.2503,
+  "lon": -123.2113,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101northofsr20lookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-us101sofsr271lookingsouth",
+  "name": "US-101 : S of SR 271 - Looking South (C030)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.9393,
+  "lon": -123.7768,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101sofsr271lookingsouth.htm"
+ },
+ {
+  "id": "caltrans-d1-us101southofsr36lookingnorth",
+  "name": "US-101 : South Of SR-36 - Looking North (C013)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.525,
+  "lon": -124.1499,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101southofsr36lookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-us101northofsr36lookingnorth",
+  "name": "US-101 : North Of SR-36 - Looking North (C003)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.5629,
+  "lon": -124.1481,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101northofsr36lookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-us101eurekasprucepointlookingnorth",
+  "name": "US-101 : Eureka / Spruce Point - Looking North (C023)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.7445,
+  "lon": -124.1993,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101eurekasprucepointlookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-us101southofsr299lookingnorth",
+  "name": "US-101 : South Of SR-299 - Looking North (C004)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.8888,
+  "lon": -124.0793,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101southofsr299lookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-us101southofcushingcreeklookingnorth",
+  "name": "US-101 : South Of Cushing Creek - Looking North (C018)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.7055,
+  "lon": -124.1261,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101southofcushingcreeklookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-us101southofus199lookingnorth",
+  "name": "US-101 : South Of US-199 - Looking North (C014)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.7794,
+  "lon": -124.1798,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101southofus199lookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-us101northofsr197lookingnorth",
+  "name": "US-101 : North Of SR-197 - Looking North (C015)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.8999,
+  "lon": -124.1368,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101northofsr197lookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-us199southoforegonstatelinelookingeast",
+  "name": "US-199 : South Of Oregon State Line - Looking East (C016)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.994,
+  "lon": -123.7202,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us199southoforegonstatelinelookingeast.htm"
+ },
+ {
+  "id": "caltrans-d1-sr299berrysummitlookingsouth",
+  "name": "SR-299 : Berry Summit - Looking South (C035)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.8969,
+  "lon": -123.7687,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr299berrysummitlookingsouth.htm"
+ },
+ {
+  "id": "caltrans-d1-sr20westofsr53lookingeast",
+  "name": "SR-20 : West Of SR-53 - Looking East (C010)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.0128,
+  "lon": -122.6314,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr20westofsr53lookingeast.htm"
+ },
+ {
+  "id": "caltrans-d1-us101southridgewoodgradelookingnorth",
+  "name": "US-101 : South Ridgewood Grade - Looking North (C027)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.3287,
+  "lon": -123.3021,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101southridgewoodgradelookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-sr1gaskersloughlookingnorth",
+  "name": "SR-1 : Gasker Slough - Looking North (CXXX)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 38.9344,
+  "lon": -123.7094,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr1gaskersloughlookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-us101sr20redwoodhighwaylookingnorth",
+  "name": "US-101 : SR-20 Redwood Highway - Looking North (C019)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.3756,
+  "lon": -123.3253,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101sr20redwoodhighwaylookingnorth.htm"
+ },
+ {
+  "id": "caltrans-d1-sr2929175jctmiddletownn",
+  "name": "SR-29: 29-175 Jct - Middletown - North",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 38.7523,
+  "lon": -122.6154,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr2929175jctmiddletownn.htm"
+ },
+ {
+  "id": "caltrans-d1-us101lastchancerela",
+  "name": "US-101: Last Chance Relay 360",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.6268,
+  "lon": -124.1125,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101lastchancerela.htm"
+ },
+ {
+  "id": "caltrans-d1-sr1elmn",
+  "name": "SR-1: Elm (North)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.4517,
+  "lon": -123.8057,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr1elmn.htm"
+ },
+ {
+  "id": "caltrans-d1-sr53damrds",
+  "name": "SR-53: Dam Rd (South)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 38.9303,
+  "lon": -122.6189,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr53damrds.htm"
+ },
+ {
+  "id": "caltrans-d1-lak1750280lookings",
+  "name": "LAK-175-0.280: Looking South",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 38.9885,
+  "lon": -122.9828,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/lak1750280lookings.htm"
+ },
+ {
+  "id": "caltrans-d1-us101sofhoplandlookings",
+  "name": "US-101: S of Hopland - Looking South",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 38.9493,
+  "lon": -123.0854,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101sofhoplandlookings.htm"
+ },
+ {
+  "id": "caltrans-d1-sr20elucernelookingn",
+  "name": "SR-20: E Lucerne - Looking North",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.0668,
+  "lon": -122.7836,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr20elucernelookingn.htm"
+ },
+ {
+  "id": "caltrans-d1-sr20nicelucernecutofflooking",
+  "name": "SR-20: Nice-Lucerne Cutoff - Looking West",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.129,
+  "lon": -122.868,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr20nicelucernecutofflooking.htm"
+ },
+ {
+  "id": "caltrans-d1-sr299lordellislooking",
+  "name": "SR-299: Lord Ellis - Looking West",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.93,
+  "lon": -123.8601,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr299lordellislooking.htm"
+ },
+ {
+  "id": "caltrans-d1-us101piercylookings",
+  "name": "US-101: Piercy, Looking South",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.9627,
+  "lon": -123.7897,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us101piercylookings.htm"
+ },
+ {
+  "id": "caltrans-d1-sr29175jctlakeports",
+  "name": "SR-29: 175 JCT (Lakeport) - South",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.0172,
+  "lon": -122.9129,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr29175jctlakeports.htm"
+ },
+ {
+  "id": "caltrans-d1-sr29liveoakkelseyvillen",
+  "name": "SR-29: Live Oak (Kelseyville) - North",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 38.9721,
+  "lon": -122.8327,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr29liveoakkelseyvillen.htm"
+ },
+ {
+  "id": "caltrans-d1-sr1littlela",
+  "name": "SR-1: Little Lake Rd",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.3092,
+  "lon": -123.796,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr1littlela.htm"
+ },
+ {
+  "id": "caltrans-d1-us19719",
+  "name": "US-197: 199 JCT",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.8055,
+  "lon": -124.0809,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us19719.htm"
+ },
+ {
+  "id": "caltrans-d1-sr299bluelake",
+  "name": "SR-299 : Blue Lake (East)",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.8847,
+  "lon": -123.9588,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/sr299bluelake.htm"
+ },
+ {
+  "id": "caltrans-d1-us1011jcts",
+  "name": "US-101: 1 JCT - South",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 39.8683,
+  "lon": -123.7135,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d1/us1011jcts.htm"
+ },
+ {
+  "id": "caltrans-d2-abramslakenb",
+  "name": "Abrams Lake NB",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.345,
+  "lon": -122.3428,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/abramslakenb.htm"
+ },
+ {
+  "id": "caltrans-d2-andersongrade",
+  "name": "Anderson Grade",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.7926,
+  "lon": -122.5894,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/andersongrade.htm"
+ },
+ {
+  "id": "caltrans-d2-antlersbridge",
+  "name": "Antlers Bridge",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.885,
+  "lon": -122.3838,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/antlersbridge.htm"
+ },
+ {
+  "id": "caltrans-d2-bassmtn",
+  "name": "BassMtn",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.7327,
+  "lon": -122.3673,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/bassmtn.htm"
+ },
+ {
+  "id": "caltrans-d2-blackbutte",
+  "name": "Black Butte",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.3541,
+  "lon": -122.3559,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/blackbutte.htm"
+ },
+ {
+  "id": "caltrans-d2-bogard",
+  "name": "Bogard",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.5855,
+  "lon": -121.0887,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/bogard.htm"
+ },
+ {
+  "id": "caltrans-d2-buckhorn",
+  "name": "Buckhorn",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.6546,
+  "lon": -122.7608,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/buckhorn.htm"
+ },
+ {
+  "id": "caltrans-d2-cedarpass",
+  "name": "Cedar Pass",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.5604,
+  "lon": -120.2877,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/cedarpass.htm"
+ },
+ {
+  "id": "caltrans-d2-centralyreka",
+  "name": "Central Yreka",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.7343,
+  "lon": -122.6309,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/centralyreka.htm"
+ },
+ {
+  "id": "caltrans-d2-deschutes",
+  "name": "Deschutes",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.4384,
+  "lon": -122.2876,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/deschutes.htm"
+ },
+ {
+  "id": "caltrans-d2-dorris",
+  "name": "Dorris",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.9727,
+  "lon": -121.9091,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/dorris.htm"
+ },
+ {
+  "id": "caltrans-d2-doyle",
+  "name": "Doyle",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.0007,
+  "lon": -120.0853,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/doyle.htm"
+ },
+ {
+  "id": "caltrans-d2-dunsmuir",
+  "name": "Dunsmuir",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.219,
+  "lon": -122.2752,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/dunsmuir.htm"
+ },
+ {
+  "id": "caltrans-d2-eastriverside",
+  "name": "East Riverside",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.406,
+  "lon": -120.6331,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/eastriverside.htm"
+ },
+ {
+  "id": "caltrans-d2-eurekaway",
+  "name": "Eureka Way",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.5838,
+  "lon": -122.4273,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/eurekaway.htm"
+ },
+ {
+  "id": "caltrans-d2-fawndale",
+  "name": "Fawndale",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.7308,
+  "lon": -122.3205,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/fawndale.htm"
+ },
+ {
+  "id": "caltrans-d2-fredonyersmt",
+  "name": "Fredonyer Smt",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.36,
+  "lon": -120.8667,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/fredonyersmt.htm"
+ },
+ {
+  "id": "caltrans-d2-grasslake",
+  "name": "Grass Lake",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.6333,
+  "lon": -122.1931,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/grasslake.htm"
+ },
+ {
+  "id": "caltrans-d2-hatchetmtn",
+  "name": "Hatchet Mtn",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.8522,
+  "lon": -121.762,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/hatchetmtn.htm"
+ },
+ {
+  "id": "caltrans-d2-hiltsandhouse",
+  "name": "Hilt Sandhouse",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 41.9928,
+  "lon": -122.6109,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/hiltsandhouse.htm"
+ },
+ {
+  "id": "caltrans-d2-janesville",
+  "name": "Janesville",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.2941,
+  "lon": -120.5085,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/janesville.htm"
+ },
+ {
+  "id": "caltrans-d2-lamoine",
+  "name": "La Moine",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.9794,
+  "lon": -122.4318,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/lamoine.htm"
+ },
+ {
+  "id": "caltrans-d2-lassenpark",
+  "name": "Lassen Park",
+  "city": "California",
+  "provider": "Caltrans",
+  "lat": 40.5448,
+  "lon": -121.5775,
+  "url": "https://cwwp2.dot.ca.gov/vm/loc/d2/lassenpark.htm"
+ },
+ {
+  "id": "ontario-511-1-1",
+  "name": "QEW West of Thompson Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 42.9143,
+  "lon": -78.958,
+  "url": "https://511on.ca/map/Cctv/1"
+ },
+ {
+  "id": "ontario-511-2-4",
+  "name": "QEW at Welland River Bridge",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.0471,
+  "lon": -79.1221,
+  "url": "https://511on.ca/map/Cctv/4"
+ },
+ {
+  "id": "ontario-511-4-10",
+  "name": "QEW at Burlington Skyway",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.3092,
+  "lon": -79.8031,
+  "url": "https://511on.ca/map/Cctv/10"
+ },
+ {
+  "id": "ontario-511-5-13",
+  "name": "QEW at Mississauga Road (2)",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.5505,
+  "lon": -79.6175,
+  "url": "https://511on.ca/map/Cctv/13"
+ },
+ {
+  "id": "ontario-511-6-16",
+  "name": "Highway 3 at Pulford Street",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 42.2571,
+  "lon": -83.0382,
+  "url": "https://511on.ca/map/Cctv/16"
+ },
+ {
+  "id": "ontario-511-7-19",
+  "name": "Highway 3 at Morse Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 42.0673,
+  "lon": -82.6192,
+  "url": "https://511on.ca/map/Cctv/19"
+ },
+ {
+  "id": "ontario-511-8-22",
+  "name": "Highway 3 at County Road 41",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 42.8389,
+  "lon": -80.3432,
+  "url": "https://511on.ca/map/Cctv/22"
+ },
+ {
+  "id": "ontario-511-9-25",
+  "name": "Highway 3 East of Dairy Side Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 42.9683,
+  "lon": -79.7775,
+  "url": "https://511on.ca/map/Cctv/25"
+ },
+ {
+  "id": "ontario-511-10-28",
+  "name": "Highway 3 near Ostryhon Corners",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 42.8912,
+  "lon": -79.3662,
+  "url": "https://511on.ca/map/Cctv/28"
+ },
+ {
+  "id": "ontario-511-11-31",
+  "name": "Highway 4 near Fifteen Mile Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.1508,
+  "lon": -81.3468,
+  "url": "https://511on.ca/map/Cctv/31"
+ },
+ {
+  "id": "ontario-511-12-34",
+  "name": "Highway 6 at Highway 5",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.3102,
+  "lon": -79.9146,
+  "url": "https://511on.ca/map/Cctv/34"
+ },
+ {
+  "id": "ontario-511-13-37",
+  "name": "Highway 6 near Sideroad 10",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.7351,
+  "lon": -80.4205,
+  "url": "https://511on.ca/map/Cctv/37"
+ },
+ {
+  "id": "ontario-511-14-40",
+  "name": "Highway 6 near Sideroad 3",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.9479,
+  "lon": -80.7158,
+  "url": "https://511on.ca/map/Cctv/40"
+ },
+ {
+  "id": "ontario-511-15-43",
+  "name": "Highway 6 near County Road 9",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.05,
+  "lon": -80.7943,
+  "url": "https://511on.ca/map/Cctv/43"
+ },
+ {
+  "id": "ontario-511-16-46",
+  "name": "Highway 6 near Hidden Valley Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 45.1533,
+  "lon": -81.4803,
+  "url": "https://511on.ca/map/Cctv/46"
+ },
+ {
+  "id": "ontario-511-17-49",
+  "name": "Highway 6 at Oswald Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 45.5684,
+  "lon": -82.0123,
+  "url": "https://511on.ca/map/Cctv/49"
+ },
+ {
+  "id": "ontario-511-18-50",
+  "name": "Highway 6 near 10 Mile Point Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 45.8736,
+  "lon": -81.8503,
+  "url": "https://511on.ca/map/Cctv/50"
+ },
+ {
+  "id": "ontario-511-19-53",
+  "name": "Highway 7 near County Road 26",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.3285,
+  "lon": -81.0192,
+  "url": "https://511on.ca/map/Cctv/53"
+ },
+ {
+  "id": "ontario-511-20-56",
+  "name": "Highway 7A near Island Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.1058,
+  "lon": -78.9167,
+  "url": "https://511on.ca/map/Cctv/56"
+ },
+ {
+  "id": "ontario-511-21-59",
+  "name": "Highway 7 near Elm Tree Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.3483,
+  "lon": -78.8043,
+  "url": "https://511on.ca/map/Cctv/59"
+ },
+ {
+  "id": "ontario-511-23-65",
+  "name": "Highway 7 near Blairton Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.4603,
+  "lon": -77.7623,
+  "url": "https://511on.ca/map/Cctv/65"
+ },
+ {
+  "id": "ontario-511-24-68",
+  "name": "Highway 7 near Highway 41",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.6244,
+  "lon": -77.1478,
+  "url": "https://511on.ca/map/Cctv/68"
+ },
+ {
+  "id": "ontario-511-25-71",
+  "name": "Highway 7 near Maberly Main Street",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.8352,
+  "lon": -76.5501,
+  "url": "https://511on.ca/map/Cctv/71"
+ },
+ {
+  "id": "ontario-511-27-77",
+  "name": "Highway 8 near Division Line",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.566,
+  "lon": -81.4223,
+  "url": "https://511on.ca/map/Cctv/77"
+ },
+ {
+  "id": "ontario-511-28-2579",
+  "name": "Highway 8 at Highway 7",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.4356,
+  "lon": -80.4565,
+  "url": "https://511on.ca/map/Cctv/2579"
+ },
+ {
+  "id": "ontario-511-29-83",
+  "name": "Highway 10 near Regional Road 10",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 43.9706,
+  "lon": -80.1107,
+  "url": "https://511on.ca/map/Cctv/83"
+ },
+ {
+  "id": "ontario-511-30-86",
+  "name": "Highway 10 near Regional Road 4",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.289,
+  "lon": -80.599,
+  "url": "https://511on.ca/map/Cctv/86"
+ },
+ {
+  "id": "ontario-511-31-89",
+  "name": "Highway 11 near Simcoe Road 169",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.7454,
+  "lon": -79.3437,
+  "url": "https://511on.ca/map/Cctv/89"
+ },
+ {
+  "id": "ontario-511-33-95",
+  "name": "Highway 11 at Highway 141",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 45.2154,
+  "lon": -79.3133,
+  "url": "https://511on.ca/map/Cctv/95"
+ },
+ {
+  "id": "ontario-511-34-98",
+  "name": "Highway 11 near Magnetawan River Bridge",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 45.6161,
+  "lon": -79.4165,
+  "url": "https://511on.ca/map/Cctv/98"
+ },
+ {
+  "id": "ontario-511-35-101",
+  "name": "Highway 11 North of Highway 522 B",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 46.0077,
+  "lon": -79.356,
+  "url": "https://511on.ca/map/Cctv/101"
+ },
+ {
+  "id": "ontario-511-36-104",
+  "name": "Highway 11 near Highway 64",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 46.7404,
+  "lon": -79.8075,
+  "url": "https://511on.ca/map/Cctv/104"
+ },
+ {
+  "id": "ontario-511-38-110",
+  "name": "Highway 11 near Highway 65",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 47.5293,
+  "lon": -79.6751,
+  "url": "https://511on.ca/map/Cctv/110"
+ },
+ {
+  "id": "ontario-511-39-113",
+  "name": "Highway 11 at Highway 112",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 47.9711,
+  "lon": -80.0179,
+  "url": "https://511on.ca/map/Cctv/113"
+ },
+ {
+  "id": "ontario-511-40-116",
+  "name": "Highway 11 near Playfair 3 Concession",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.4094,
+  "lon": -80.3175,
+  "url": "https://511on.ca/map/Cctv/116"
+ },
+ {
+  "id": "ontario-511-41-119",
+  "name": "Highway 11 near Jacobs Hill Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.7727,
+  "lon": -80.8043,
+  "url": "https://511on.ca/map/Cctv/119"
+ },
+ {
+  "id": "ontario-511-42-122",
+  "name": "Highway 11 near Highway 668",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.0584,
+  "lon": -81.2454,
+  "url": "https://511on.ca/map/Cctv/122"
+ },
+ {
+  "id": "ontario-511-43-125",
+  "name": "Highway 11 near Main Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.2893,
+  "lon": -81.7855,
+  "url": "https://511on.ca/map/Cctv/125"
+ },
+ {
+  "id": "ontario-511-44-128",
+  "name": "Highway 11 near McCowan Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.5537,
+  "lon": -83.0064,
+  "url": "https://511on.ca/map/Cctv/128"
+ },
+ {
+  "id": "ontario-511-45-131",
+  "name": "Highway 11 near Bannerman Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.7143,
+  "lon": -83.8187,
+  "url": "https://511on.ca/map/Cctv/131"
+ },
+ {
+  "id": "ontario-511-46-134",
+  "name": "Highway 11 at Nagagami River Bridge",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.772,
+  "lon": -84.5385,
+  "url": "https://511on.ca/map/Cctv/134"
+ },
+ {
+  "id": "ontario-511-47-137",
+  "name": "Highway 11 west of Highway 631",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.7566,
+  "lon": -84.9575,
+  "url": "https://511on.ca/map/Cctv/137"
+ },
+ {
+  "id": "ontario-511-48-140",
+  "name": "Highway 11 near East Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.8004,
+  "lon": -85.7119,
+  "url": "https://511on.ca/map/Cctv/140"
+ },
+ {
+  "id": "ontario-511-49-143",
+  "name": "Highway 11 at Highway 625",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.7932,
+  "lon": -86.3177,
+  "url": "https://511on.ca/map/Cctv/143"
+ },
+ {
+  "id": "ontario-511-50-146",
+  "name": "Highway 11 near Rock Point Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.7061,
+  "lon": -87.3804,
+  "url": "https://511on.ca/map/Cctv/146"
+ },
+ {
+  "id": "ontario-511-51-149",
+  "name": "Highway 11 near Gorge Creek Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.3031,
+  "lon": -88.0992,
+  "url": "https://511on.ca/map/Cctv/149"
+ },
+ {
+  "id": "ontario-511-52-152",
+  "name": "Highway 11 at Highway 102",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.5344,
+  "lon": -89.6498,
+  "url": "https://511on.ca/map/Cctv/152"
+ },
+ {
+  "id": "ontario-511-53-155",
+  "name": "Highway 11 near Kash River Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.6539,
+  "lon": -90.4192,
+  "url": "https://511on.ca/map/Cctv/155"
+ },
+ {
+  "id": "ontario-511-54-158",
+  "name": "Highway 11 near Highway 623",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.7282,
+  "lon": -91.3267,
+  "url": "https://511on.ca/map/Cctv/158"
+ },
+ {
+  "id": "ontario-511-55-161",
+  "name": "Highway 11 near Camp River Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.7349,
+  "lon": -92.2846,
+  "url": "https://511on.ca/map/Cctv/161"
+ },
+ {
+  "id": "ontario-511-56-164",
+  "name": "Highway 11 West of Rainy Lake Scenic Lookout",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.6526,
+  "lon": -93.307,
+  "url": "https://511on.ca/map/Cctv/164"
+ },
+ {
+  "id": "ontario-511-57-167",
+  "name": "Highway 11 and Highway 71",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.6435,
+  "lon": -93.916,
+  "url": "https://511on.ca/map/Cctv/167"
+ },
+ {
+  "id": "ontario-511-58-170",
+  "name": "Highway 11 near Worthington Road 3",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.7224,
+  "lon": -94.4747,
+  "url": "https://511on.ca/map/Cctv/170"
+ },
+ {
+  "id": "ontario-511-59-173",
+  "name": "Highway 12 near Highway 48",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.3725,
+  "lon": -79.1074,
+  "url": "https://511on.ca/map/Cctv/173"
+ },
+ {
+  "id": "ontario-511-60-176",
+  "name": "Highway 15 near Regional Road 5",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 44.779,
+  "lon": -76.1103,
+  "url": "https://511on.ca/map/Cctv/176"
+ },
+ {
+  "id": "ontario-511-61-179",
+  "name": "Highway 17 near Rush Bay Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.7244,
+  "lon": -94.9484,
+  "url": "https://511on.ca/map/Cctv/179"
+ },
+ {
+  "id": "ontario-511-64-188",
+  "name": "Highway 17 near English River",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.2319,
+  "lon": -90.966,
+  "url": "https://511on.ca/map/Cctv/188"
+ },
+ {
+  "id": "ontario-511-65-191",
+  "name": "Highway 17 near Dog River Road",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.8908,
+  "lon": -90.0083,
+  "url": "https://511on.ca/map/Cctv/191"
+ },
+ {
+  "id": "ontario-511-66-194",
+  "name": "Highway 17 near 5 Road North",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 48.6642,
+  "lon": -88.6577,
+  "url": "https://511on.ca/map/Cctv/194"
+ },
+ {
+  "id": "ontario-511-67-197",
+  "name": "Highway 17 at Highway 11",
+  "city": "Ontario",
+  "provider": "Ontario 511",
+  "lat": 49.0208,
+  "lon": -88.243,
+  "url": "https://511on.ca/map/Cctv/197"
+ }
+]

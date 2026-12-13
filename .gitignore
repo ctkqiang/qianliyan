@@ -1,0 +1,16 @@
+# Build artefacts
+build/
+dist/
+*.test
+coverage.out
+coverage.html
+
+# Data-generation cache (the generated catalogs and mask are committed)
+.cache/
+.cache-inputs/
+
+# Editor / OS noise
+.DS_Store
+.idea/
+.vscode/
+*.swp

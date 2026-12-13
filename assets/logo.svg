@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="18" fill="#02070a"/>
+  <rect x="8" y="8" width="496" height="496" rx="12" fill="none" stroke="#1c4a52" stroke-width="1.5"/>
+  <g stroke="#123239" fill="none" stroke-width="1">
+    <circle cx="256" cy="232" r="198"/>
+    <circle cx="256" cy="232" r="152"/>
+    <circle cx="256" cy="232" r="106"/>
+    <circle cx="256" cy="232" r="60"/>
+    <path d="M40 232 H472 M256 16 V448"/>
+  </g>
+  <g stroke="#1c4a52" stroke-width="1">
+    <path d="M256 22 v18 M256 424 v18 M46 232 h18 M448 232 h18"/>
+  </g>
+  <path d="M78 232 Q256 86 434 232 Q256 378 78 232 Z" fill="#04171c" stroke="#35e0d0" stroke-width="2.5"/>
+  <g clip-path="url(#eye-clip)">
+    <circle cx="256" cy="232" r="86" fill="#0a3d3a"/>
+    <g stroke="#35e0d0" fill="none" opacity="0.55">
+      <ellipse cx="256" cy="232" rx="86" ry="34"/>
+      <ellipse cx="256" cy="232" rx="55" ry="86"/>
+      <ellipse cx="256" cy="232" rx="86" ry="12" transform="rotate(-24 256 232)"/>
+      <path d="M170 232 H342 M256 146 V318"/>
+    </g>
+    <circle cx="256" cy="232" r="30" fill="#02070a" stroke="#7cf7c8" stroke-width="2"/>
+    <circle cx="256" cy="232" r="9" fill="#35e0d0"/>
+    <circle cx="247" cy="223" r="4" fill="#e6fffa"/>
+  </g>
+  <defs>
+    <clipPath id="eye-clip">
+      <path d="M80 232 Q256 90 432 232 Q256 374 80 232 Z"/>
+    </clipPath>
+  </defs>
+  <g stroke="#35e0d0" stroke-width="2" fill="none">
+    <path d="M78 200 v-26 h26 M434 200 v-26 h-26 M78 264 v26 h26 M434 264 v26 h-26"/>
+  </g>
+  <g font-family="Menlo, ui-monospace, monospace" text-anchor="middle">
+    <text x="256" y="438" fill="#c8f4ef" font-size="30" font-weight="bold" letter-spacing="6">QIANLIYAN</text>
+    <text x="256" y="464" fill="#5b7d80" font-size="10" letter-spacing="3.4">千里眼 // TERMINAL ISR CONSOLE</text>
+    <text x="256" y="486" fill="#1c4a52" font-size="8" letter-spacing="2.2">PUBLIC OSINT · DISPLAY-GRADE</text>
+  </g>
+</svg>

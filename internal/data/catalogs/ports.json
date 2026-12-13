@@ -1,0 +1,1962 @@
+[
+ {
+  "name": "Alger",
+  "country": "Algeria",
+  "lat": 36.767,
+  "lon": 3.067,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Annaba",
+  "country": "Algeria",
+  "lat": 36.917,
+  "lon": 7.767,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Oran",
+  "country": "Algeria",
+  "lat": 35.7,
+  "lon": -0.633,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Buenos Aires",
+  "country": "Argentina",
+  "lat": -34.6,
+  "lon": -58.367,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Rosario",
+  "country": "Argentina",
+  "lat": -32.95,
+  "lon": -60.633,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Fremantle",
+  "country": "Australia",
+  "lat": -32.05,
+  "lon": 115.75,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Hobart",
+  "country": "Australia",
+  "lat": -42.883,
+  "lon": 147.333,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Port Adelaide",
+  "country": "Australia",
+  "lat": -34.85,
+  "lon": 138.5,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Port Dalrymple",
+  "country": "Australia",
+  "lat": -41.133,
+  "lon": 146.833,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Khalifa Bin Salman",
+  "country": "Bahrain",
+  "lat": 26.25,
+  "lon": 50.75,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Ghent",
+  "country": "Belgium",
+  "lat": 51.067,
+  "lon": 3.733,
+  "size": "Medium",
+  "type": "Lake or canal"
+ },
+ {
+  "name": "Ireland Island",
+  "country": "Bermuda",
+  "lat": 32.317,
+  "lon": -64.833,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Belem",
+  "country": "Brazil",
+  "lat": -1.45,
+  "lon": -48.5,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Dtse / Gegua Oil Terminal",
+  "country": "Brazil",
+  "lat": -22.817,
+  "lon": -43.15,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Itajai",
+  "country": "Brazil",
+  "lat": -26.917,
+  "lon": -48.633,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Port De Salvador",
+  "country": "Brazil",
+  "lat": -12.967,
+  "lon": -38.517,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Porto Alegre",
+  "country": "Brazil",
+  "lat": -30.033,
+  "lon": -51.233,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Recife",
+  "country": "Brazil",
+  "lat": -8.05,
+  "lon": -34.867,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Rio Grande",
+  "country": "Brazil",
+  "lat": -32.05,
+  "lon": -52.083,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Santos",
+  "country": "Brazil",
+  "lat": -23.95,
+  "lon": -46.3,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Tubarao",
+  "country": "Brazil",
+  "lat": -20.283,
+  "lon": -40.25,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Kampong Saom",
+  "country": "Cambodia",
+  "lat": 10.633,
+  "lon": 103.5,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Canaport (St. John)",
+  "country": "Canada",
+  "lat": 45.2,
+  "lon": -65.983,
+  "size": "Large",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Halifax",
+  "country": "Canada",
+  "lat": 44.65,
+  "lon": -63.583,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Montreal",
+  "country": "Canada",
+  "lat": 45.517,
+  "lon": -73.55,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "New Westminster",
+  "country": "Canada",
+  "lat": 49.2,
+  "lon": -122.917,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Prince Rupert",
+  "country": "Canada",
+  "lat": 54.317,
+  "lon": -130.333,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Quebec",
+  "country": "Canada",
+  "lat": 46.817,
+  "lon": -71.217,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Sept Iles",
+  "country": "Canada",
+  "lat": 50.2,
+  "lon": -66.383,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Sydney",
+  "country": "Canada",
+  "lat": 46.15,
+  "lon": -60.2,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Thunder Bay",
+  "country": "Canada",
+  "lat": 48.4,
+  "lon": -89.233,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Antofagasta",
+  "country": "Chile",
+  "lat": -23.65,
+  "lon": -70.417,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Bahia De Valparaiso",
+  "country": "Chile",
+  "lat": -33.033,
+  "lon": -71.617,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Chaozhou",
+  "country": "China",
+  "lat": 23.617,
+  "lon": 117.083,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Dalian",
+  "country": "China",
+  "lat": 38.917,
+  "lon": 121.667,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Fang-Cheng",
+  "country": "China",
+  "lat": 21.75,
+  "lon": 108.35,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Guangzhou",
+  "country": "China",
+  "lat": 23.117,
+  "lon": 113.233,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Hankow",
+  "country": "China",
+  "lat": 30.583,
+  "lon": 114.283,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Lon Shui Terminal",
+  "country": "China",
+  "lat": 20.833,
+  "lon": 115.683,
+  "size": "Large",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Qingdao Gang",
+  "country": "China",
+  "lat": 36.033,
+  "lon": 120.267,
+  "size": "Large",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Qinhuangdao",
+  "country": "China",
+  "lat": 39.933,
+  "lon": 119.617,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Shanghai",
+  "country": "China",
+  "lat": 31.217,
+  "lon": 121.5,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Tianjin Xin Gang",
+  "country": "China",
+  "lat": 38.967,
+  "lon": 117.833,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Weihai",
+  "country": "China",
+  "lat": 37.5,
+  "lon": 122.1,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Wenzhou",
+  "country": "China",
+  "lat": 28.017,
+  "lon": 120.65,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Flying Fish Cove",
+  "country": "Christmas Island",
+  "lat": -10.417,
+  "lon": 105.7,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Split",
+  "country": "Croatia",
+  "lat": 43.5,
+  "lon": 16.433,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Al Iskandariyh (Alexandria)",
+  "country": "Egypt",
+  "lat": 31.167,
+  "lon": 29.833,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "As Suways",
+  "country": "Egypt",
+  "lat": 29.967,
+  "lon": 32.55,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Bur Sa'id",
+  "country": "Egypt",
+  "lat": 31.267,
+  "lon": 32.3,
+  "size": "Large",
+  "type": "Lake or canal"
+ },
+ {
+  "name": "Ras Shukhier",
+  "country": "Egypt",
+  "lat": 28.133,
+  "lon": 33.283,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Stanley",
+  "country": "Falkland Islands (Islas Malvinas)",
+  "lat": -51.7,
+  "lon": -57.833,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Pori",
+  "country": "Finland",
+  "lat": 61.483,
+  "lon": 21.8,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Bayonne",
+  "country": "France",
+  "lat": 43.5,
+  "lon": -1.467,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Bordeaux",
+  "country": "France",
+  "lat": 44.867,
+  "lon": -0.567,
+  "size": "Large",
+  "type": "River tide gate"
+ },
+ {
+  "name": "Boulogne-Sur-Mer",
+  "country": "France",
+  "lat": 50.733,
+  "lon": 1.6,
+  "size": "Medium",
+  "type": "River tide gate"
+ },
+ {
+  "name": "La Pallice",
+  "country": "France",
+  "lat": 46.167,
+  "lon": -1.217,
+  "size": "Medium",
+  "type": "Coastal tide gate"
+ },
+ {
+  "name": "Lorient",
+  "country": "France",
+  "lat": 47.75,
+  "lon": -3.35,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Port Of Le Havre",
+  "country": "France",
+  "lat": 49.483,
+  "lon": 0.117,
+  "size": "Large",
+  "type": "River tide gate"
+ },
+ {
+  "name": "Rade De Cherbourg",
+  "country": "France",
+  "lat": 49.65,
+  "lon": -1.633,
+  "size": "Large",
+  "type": "Coastal tide gate"
+ },
+ {
+  "name": "Toulon",
+  "country": "France",
+  "lat": 43.1,
+  "lon": 5.917,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Libreville",
+  "country": "Gabon",
+  "lat": 0.383,
+  "lon": 9.45,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Brake",
+  "country": "Germany",
+  "lat": 53.333,
+  "lon": 8.483,
+  "size": "Medium",
+  "type": "River tide gate"
+ },
+ {
+  "name": "Emden",
+  "country": "Germany",
+  "lat": 53.333,
+  "lon": 7.183,
+  "size": "Medium",
+  "type": "River tide gate"
+ },
+ {
+  "name": "Hamburg",
+  "country": "Germany",
+  "lat": 53.55,
+  "lon": 9.933,
+  "size": "Large",
+  "type": "Lake or canal"
+ },
+ {
+  "name": "Alexandroupoli",
+  "country": "Greece",
+  "lat": 40.833,
+  "lon": 25.883,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Iraklion",
+  "country": "Greece",
+  "lat": 35.35,
+  "lon": 25.15,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Kerkira",
+  "country": "Greece",
+  "lat": 39.617,
+  "lon": 19.933,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Ormos Aliveriou",
+  "country": "Greece",
+  "lat": 38.383,
+  "lon": 24.05,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Thessaloniki",
+  "country": "Greece",
+  "lat": 40.633,
+  "lon": 22.933,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Pointe A Pitre",
+  "country": "Guadeloupe",
+  "lat": 16.233,
+  "lon": -61.533,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Apra Harbor",
+  "country": "Guam",
+  "lat": 13.45,
+  "lon": 144.617,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Conakry",
+  "country": "Guinea",
+  "lat": 9.517,
+  "lon": -13.717,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Georgetown",
+  "country": "Guyana",
+  "lat": 6.833,
+  "lon": -58.167,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Belawan",
+  "country": "Indonesia",
+  "lat": 3.783,
+  "lon": 98.683,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Cilacap",
+  "country": "Indonesia",
+  "lat": -7.733,
+  "lon": 109,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Dumai",
+  "country": "Indonesia",
+  "lat": 1.683,
+  "lon": 101.45,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Jakarta",
+  "country": "Indonesia",
+  "lat": -6.1,
+  "lon": 106.883,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Kasim Terminal",
+  "country": "Indonesia",
+  "lat": -1.3,
+  "lon": 131.017,
+  "size": "Large",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Palembang",
+  "country": "Indonesia",
+  "lat": -2.983,
+  "lon": 104.767,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Surabaya",
+  "country": "Indonesia",
+  "lat": -7.2,
+  "lon": 112.733,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Ujung Pandang",
+  "country": "Indonesia",
+  "lat": -5.133,
+  "lon": 119.4,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Abadan",
+  "country": "Iran",
+  "lat": 30.333,
+  "lon": 48.283,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Bushehr",
+  "country": "Iran",
+  "lat": 28.983,
+  "lon": 50.833,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Cobh",
+  "country": "Ireland",
+  "lat": 51.85,
+  "lon": -8.3,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Dublin",
+  "country": "Ireland",
+  "lat": 53.35,
+  "lon": -6.25,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Haifa",
+  "country": "Israel",
+  "lat": 32.817,
+  "lon": 35,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Augusta",
+  "country": "Italy",
+  "lat": 37.217,
+  "lon": 15.233,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Bari",
+  "country": "Italy",
+  "lat": 41.146,
+  "lon": 16.846,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Cagliari",
+  "country": "Italy",
+  "lat": 39.19,
+  "lon": 9.102,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Civitavecchia",
+  "country": "Italy",
+  "lat": 42.102,
+  "lon": 11.771,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Genova",
+  "country": "Italy",
+  "lat": 44.398,
+  "lon": 8.922,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Gioia Tauro",
+  "country": "Italy",
+  "lat": 38.444,
+  "lon": 15.89,
+  "size": "Large",
+  "type": "Lake or canal"
+ },
+ {
+  "name": "Livorno",
+  "country": "Italy",
+  "lat": 43.542,
+  "lon": 10.29,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Monfalcone",
+  "country": "Italy",
+  "lat": 45.783,
+  "lon": 13.55,
+  "size": "Medium",
+  "type": "River basin"
+ },
+ {
+  "name": "Napoli",
+  "country": "Italy",
+  "lat": 40.833,
+  "lon": 14.275,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Porto Di Corsini",
+  "country": "Italy",
+  "lat": 44.495,
+  "lon": 12.291,
+  "size": "Medium",
+  "type": "Lake or canal"
+ },
+ {
+  "name": "Fukui Ko",
+  "country": "Japan",
+  "lat": 36.183,
+  "lon": 136.1,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Fukuyama",
+  "country": "Japan",
+  "lat": 34.433,
+  "lon": 133.433,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Hakata",
+  "country": "Japan",
+  "lat": 33.6,
+  "lon": 130.4,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Hakodate Ko",
+  "country": "Japan",
+  "lat": 41.783,
+  "lon": 140.717,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Higashi-Harima",
+  "country": "Japan",
+  "lat": 34.7,
+  "lon": 134.833,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Ishikari Bay New Port",
+  "country": "Japan",
+  "lat": 43.217,
+  "lon": 141.283,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Kagoshima Ko",
+  "country": "Japan",
+  "lat": 31.583,
+  "lon": 130.567,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Kawasaki Ko",
+  "country": "Japan",
+  "lat": 35.5,
+  "lon": 139.767,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Kushiro Ko",
+  "country": "Japan",
+  "lat": 42.983,
+  "lon": 144.367,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Mikawa",
+  "country": "Japan",
+  "lat": 34.717,
+  "lon": 137.3,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Niigata Ko",
+  "country": "Japan",
+  "lat": 37.917,
+  "lon": 139.05,
+  "size": "Medium",
+  "type": "River basin"
+ },
+ {
+  "name": "Tokuyama",
+  "country": "Japan",
+  "lat": 34.033,
+  "lon": 131.817,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Mombasa",
+  "country": "Kenya",
+  "lat": -4.067,
+  "lon": 39.667,
+  "size": "Medium",
+  "type": "Coastal tide gate"
+ },
+ {
+  "name": "Busan",
+  "country": "Korea, South",
+  "lat": 35.1,
+  "lon": 129.033,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Inchon",
+  "country": "Korea, South",
+  "lat": 37.467,
+  "lon": 126.617,
+  "size": "Large",
+  "type": "River basin"
+ },
+ {
+  "name": "Mokpo",
+  "country": "Korea, South",
+  "lat": 34.783,
+  "lon": 126.383,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Mina Al Ahmadi",
+  "country": "Kuwait",
+  "lat": 29.067,
+  "lon": 48.167,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Riga",
+  "country": "Latvia",
+  "lat": 56.95,
+  "lon": 24.1,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Banghazi",
+  "country": "Libya",
+  "lat": 32.117,
+  "lon": 20.05,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Mina Tarabulus (Tripoli)",
+  "country": "Libya",
+  "lat": 32.9,
+  "lon": 13.183,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Johor",
+  "country": "Malaysia",
+  "lat": 1.433,
+  "lon": 103.9,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Kota Kinabalu",
+  "country": "Malaysia",
+  "lat": 5.983,
+  "lon": 116.067,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Port Klang",
+  "country": "Malaysia",
+  "lat": 3,
+  "lon": 101.4,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Pulau Pinang",
+  "country": "Malaysia",
+  "lat": 5.417,
+  "lon": 100.35,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Tapis Marine Terminal A",
+  "country": "Malaysia",
+  "lat": 5.517,
+  "lon": 105.017,
+  "size": "Large",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Valletta Harbors",
+  "country": "Malta",
+  "lat": 35.9,
+  "lon": 14.517,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Fort De France",
+  "country": "Martinique",
+  "lat": 14.6,
+  "lon": -61.067,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Nouadhibou",
+  "country": "Mauritania",
+  "lat": 20.917,
+  "lon": -17.05,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Acapulco",
+  "country": "Mexico",
+  "lat": 16.85,
+  "lon": -99.933,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Ensenada",
+  "country": "Mexico",
+  "lat": 31.867,
+  "lon": -116.633,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Manzanillo",
+  "country": "Mexico",
+  "lat": 19.05,
+  "lon": -104.317,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Mazatlan",
+  "country": "Mexico",
+  "lat": 23.2,
+  "lon": -106.417,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Agadir",
+  "country": "Morocco",
+  "lat": 30.433,
+  "lon": -9.633,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Casablanca",
+  "country": "Morocco",
+  "lat": 33.6,
+  "lon": -7.617,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Beira",
+  "country": "Mozambique",
+  "lat": -19.833,
+  "lon": 34.833,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Maputo",
+  "country": "Mozambique",
+  "lat": -25.963,
+  "lon": 32.545,
+  "size": "Medium",
+  "type": "Lake or canal"
+ },
+ {
+  "name": "Amsterdam",
+  "country": "Netherlands",
+  "lat": 52.367,
+  "lon": 4.9,
+  "size": "Large",
+  "type": "Lake or canal"
+ },
+ {
+  "name": "Auckland",
+  "country": "New Zealand",
+  "lat": -36.85,
+  "lon": 174.767,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Wellington",
+  "country": "New Zealand",
+  "lat": -41.283,
+  "lon": 174.783,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Lagos",
+  "country": "Nigeria",
+  "lat": 6.4,
+  "lon": 3.4,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Harstad",
+  "country": "Norway",
+  "lat": 68.8,
+  "lon": 16.55,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Karsto",
+  "country": "Norway",
+  "lat": 59.267,
+  "lon": 5.517,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Karachi",
+  "country": "Pakistan",
+  "lat": 24.783,
+  "lon": 66.983,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Balboa",
+  "country": "Panama",
+  "lat": 8.95,
+  "lon": -79.567,
+  "size": "Medium",
+  "type": "Lake or canal"
+ },
+ {
+  "name": "Puerto Del Callao",
+  "country": "Peru",
+  "lat": -12.05,
+  "lon": -77.15,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Batangas City",
+  "country": "Philippines",
+  "lat": 13.75,
+  "lon": 121.05,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Cagayan De Oro",
+  "country": "Philippines",
+  "lat": 8.5,
+  "lon": 124.667,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Cebu",
+  "country": "Philippines",
+  "lat": 10.3,
+  "lon": 123.9,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "San Fernando Harbor",
+  "country": "Philippines",
+  "lat": 16.617,
+  "lon": 120.317,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Gdansk",
+  "country": "Poland",
+  "lat": 54.35,
+  "lon": 18.667,
+  "size": "Large",
+  "type": "Lake or canal"
+ },
+ {
+  "name": "Szczecin",
+  "country": "Poland",
+  "lat": 53.417,
+  "lon": 14.55,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Aveiro",
+  "country": "Portugal",
+  "lat": 40.65,
+  "lon": -8.65,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Funchal",
+  "country": "Portugal",
+  "lat": 32.633,
+  "lon": -16.917,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Lagos",
+  "country": "Portugal",
+  "lat": 37.1,
+  "lon": -8.617,
+  "size": "Large",
+  "type": "U"
+ },
+ {
+  "name": "Lisboa",
+  "country": "Portugal",
+  "lat": 38.7,
+  "lon": -9.167,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Ensenada Honda",
+  "country": "Puerto Rico",
+  "lat": 18.233,
+  "lon": -65.633,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Constanta",
+  "country": "Romania",
+  "lat": 44.167,
+  "lon": 28.65,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "De Kastri",
+  "country": "Russia",
+  "lat": 51.467,
+  "lon": 140.783,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Dudinka",
+  "country": "Russia",
+  "lat": 69.4,
+  "lon": 86.167,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Kaliningrad",
+  "country": "Russia",
+  "lat": 54.7,
+  "lon": 20.483,
+  "size": "Medium",
+  "type": "River basin"
+ },
+ {
+  "name": "Murmansk",
+  "country": "Russia",
+  "lat": 68.983,
+  "lon": 33.05,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Novorossiysk",
+  "country": "Russia",
+  "lat": 44.717,
+  "lon": 37.783,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Sankt-Peterburg",
+  "country": "Russia",
+  "lat": 59.933,
+  "lon": 30.3,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Vladivostok",
+  "country": "Russia",
+  "lat": 43.109,
+  "lon": 131.888,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Georgetown",
+  "country": "Saint Helena, Ascension, And Tristan Da Cunha",
+  "lat": -7.933,
+  "lon": -14.417,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Jamestown",
+  "country": "Saint Helena, Ascension, And Tristan Da Cunha",
+  "lat": -15.917,
+  "lon": -5.717,
+  "size": "Large",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Dakar",
+  "country": "Senegal",
+  "lat": 14.683,
+  "lon": -17.433,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Muqdisho",
+  "country": "Somalia",
+  "lat": 2.033,
+  "lon": 45.35,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Cape Town",
+  "country": "South Africa",
+  "lat": -33.917,
+  "lon": 18.417,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Durban",
+  "country": "South Africa",
+  "lat": -29.867,
+  "lon": 31.067,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Mossel Bay",
+  "country": "South Africa",
+  "lat": -34.175,
+  "lon": 22.146,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Port Elizabeth",
+  "country": "South Africa",
+  "lat": -33.952,
+  "lon": 25.643,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Alicante",
+  "country": "Spain",
+  "lat": 38.333,
+  "lon": -0.483,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Barcelona",
+  "country": "Spain",
+  "lat": 41.35,
+  "lon": 2.167,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Cadiz",
+  "country": "Spain",
+  "lat": 36.533,
+  "lon": -6.3,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Ferrol",
+  "country": "Spain",
+  "lat": 43.483,
+  "lon": -8.233,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Las Palmas",
+  "country": "Spain",
+  "lat": 28.15,
+  "lon": -15.417,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Malaga",
+  "country": "Spain",
+  "lat": 36.717,
+  "lon": -4.417,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Palma De Mallorca",
+  "country": "Spain",
+  "lat": 39.567,
+  "lon": 2.633,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Puerto De Bilbao",
+  "country": "Spain",
+  "lat": 43.35,
+  "lon": -3.05,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Vigo",
+  "country": "Spain",
+  "lat": 42.233,
+  "lon": -8.717,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Beshayer Oil Terminal",
+  "country": "Sudan",
+  "lat": 19.4,
+  "lon": 37.317,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Norrkoping",
+  "country": "Sweden",
+  "lat": 58.583,
+  "lon": 16.2,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Stockholm",
+  "country": "Sweden",
+  "lat": 59.333,
+  "lon": 18.05,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Chi-Lung",
+  "country": "Taiwan",
+  "lat": 25.133,
+  "lon": 121.767,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Kao-Hsiung",
+  "country": "Taiwan",
+  "lat": 22.617,
+  "lon": 120.25,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Dar Es Salaam",
+  "country": "Tanzania",
+  "lat": -6.817,
+  "lon": 39.3,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Bangkok",
+  "country": "Thailand",
+  "lat": 13.75,
+  "lon": 100.5,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "La Goulette",
+  "country": "Tunisia",
+  "lat": 36.8,
+  "lon": 10.3,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Tazerka Oil Terminal",
+  "country": "Tunisia",
+  "lat": 36.6,
+  "lon": 11.683,
+  "size": "Medium",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Haydarpasa",
+  "country": "Turkey",
+  "lat": 41,
+  "lon": 29.017,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Izmir",
+  "country": "Turkey",
+  "lat": 38.433,
+  "lon": 27.133,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Mersin",
+  "country": "Turkey",
+  "lat": 36.8,
+  "lon": 34.633,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Samsun",
+  "country": "Turkey",
+  "lat": 41.3,
+  "lon": 36.35,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Illichivsk",
+  "country": "Ukraine",
+  "lat": 46.3,
+  "lon": 30.65,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Sevastopol",
+  "country": "Ukraine",
+  "lat": 44.617,
+  "lon": 33.533,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Abu Zaby",
+  "country": "United Arab Emirates",
+  "lat": 24.5,
+  "lon": 54.333,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Jabal Az Zannah/ruways",
+  "country": "United Arab Emirates",
+  "lat": 24.2,
+  "lon": 52.7,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Khawr Fakkan",
+  "country": "United Arab Emirates",
+  "lat": 25.363,
+  "lon": 56.369,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Aberdeen",
+  "country": "United Kingdom",
+  "lat": 57.15,
+  "lon": -2.083,
+  "size": "Medium",
+  "type": "River basin"
+ },
+ {
+  "name": "Barrow In Furness",
+  "country": "United Kingdom",
+  "lat": 54.117,
+  "lon": -3.233,
+  "size": "Medium",
+  "type": "Coastal tide gate"
+ },
+ {
+  "name": "Barry",
+  "country": "United Kingdom",
+  "lat": 51.4,
+  "lon": -3.267,
+  "size": "Medium",
+  "type": "Coastal tide gate"
+ },
+ {
+  "name": "Belfast",
+  "country": "United Kingdom",
+  "lat": 54.617,
+  "lon": -5.9,
+  "size": "Large",
+  "type": "River basin"
+ },
+ {
+  "name": "Blyth",
+  "country": "United Kingdom",
+  "lat": 55.117,
+  "lon": -1.5,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Falmouth Harbour",
+  "country": "United Kingdom",
+  "lat": 50.15,
+  "lon": -5.067,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Glasgow",
+  "country": "United Kingdom",
+  "lat": 55.867,
+  "lon": -4.283,
+  "size": "Medium",
+  "type": "River tide gate"
+ },
+ {
+  "name": "Grimsby",
+  "country": "United Kingdom",
+  "lat": 53.583,
+  "lon": -0.067,
+  "size": "Medium",
+  "type": "River tide gate"
+ },
+ {
+  "name": "Lerwick",
+  "country": "United Kingdom",
+  "lat": 60.167,
+  "lon": -1.15,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "London",
+  "country": "United Kingdom",
+  "lat": 51.5,
+  "lon": -0.083,
+  "size": "Large",
+  "type": "River basin"
+ },
+ {
+  "name": "Londonderry",
+  "country": "United Kingdom",
+  "lat": 55,
+  "lon": -7.317,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Lyness",
+  "country": "United Kingdom",
+  "lat": 58.833,
+  "lon": -3.2,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Milford Haven",
+  "country": "United Kingdom",
+  "lat": 51.717,
+  "lon": -5.033,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Southampton",
+  "country": "United Kingdom",
+  "lat": 50.9,
+  "lon": -1.4,
+  "size": "Large",
+  "type": "River basin"
+ },
+ {
+  "name": "Albany",
+  "country": "United States",
+  "lat": 42.65,
+  "lon": -73.75,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Baltimore",
+  "country": "United States",
+  "lat": 39.267,
+  "lon": -76.583,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Bayonne",
+  "country": "United States",
+  "lat": 40.683,
+  "lon": -74.1,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Beaumont",
+  "country": "United States",
+  "lat": 30.083,
+  "lon": -94.083,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Boston",
+  "country": "United States",
+  "lat": 42.35,
+  "lon": -71.05,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Bremerton",
+  "country": "United States",
+  "lat": 47.567,
+  "lon": -122.65,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Buffalo",
+  "country": "United States",
+  "lat": 42.883,
+  "lon": -78.883,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Buffington",
+  "country": "United States",
+  "lat": 41.633,
+  "lon": -87.417,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Chester",
+  "country": "United States",
+  "lat": 39.85,
+  "lon": -75.35,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Cleveland",
+  "country": "United States",
+  "lat": 41.5,
+  "lon": -81.717,
+  "size": "Large",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Corpus Christi",
+  "country": "United States",
+  "lat": 27.817,
+  "lon": -97.4,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Detroit",
+  "country": "United States",
+  "lat": 42.333,
+  "lon": -83.033,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Duluth",
+  "country": "United States",
+  "lat": 46.767,
+  "lon": -92.1,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Empire",
+  "country": "United States",
+  "lat": 43.4,
+  "lon": -124.283,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Hilo",
+  "country": "United States",
+  "lat": 19.733,
+  "lon": -155.067,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Honolulu",
+  "country": "United States",
+  "lat": 21.3,
+  "lon": -157.867,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Houston",
+  "country": "United States",
+  "lat": 29.75,
+  "lon": -95.283,
+  "size": "Large",
+  "type": "River tide gate"
+ },
+ {
+  "name": "Jacksonville",
+  "country": "United States",
+  "lat": 30.317,
+  "lon": -81.65,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Long Beach",
+  "country": "United States",
+  "lat": 33.767,
+  "lon": -118.183,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Loop Terminal",
+  "country": "United States",
+  "lat": 28.883,
+  "lon": -90.017,
+  "size": "Large",
+  "type": "Open roadstead"
+ },
+ {
+  "name": "Milwaukee",
+  "country": "United States",
+  "lat": 43.033,
+  "lon": -87.883,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Mobile",
+  "country": "United States",
+  "lat": 30.683,
+  "lon": -88.117,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Newport News",
+  "country": "United States",
+  "lat": 36.967,
+  "lon": -76.433,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Oakland",
+  "country": "United States",
+  "lat": 37.817,
+  "lon": -122.333,
+  "size": "Large",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Port Everglades",
+  "country": "United States",
+  "lat": 26.1,
+  "lon": -80.117,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Portland",
+  "country": "United States",
+  "lat": 43.667,
+  "lon": -70.25,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Portland",
+  "country": "United States",
+  "lat": 45.517,
+  "lon": -122.667,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Savannah",
+  "country": "United States",
+  "lat": 32.083,
+  "lon": -81.083,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Tampa",
+  "country": "United States",
+  "lat": 27.917,
+  "lon": -82.45,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Tri-City Port",
+  "country": "United States",
+  "lat": 38.717,
+  "lon": -90.2,
+  "size": "Large",
+  "type": "River natural"
+ },
+ {
+  "name": "Wilmington",
+  "country": "United States",
+  "lat": 34.233,
+  "lon": -77.95,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Montevideo",
+  "country": "Uruguay",
+  "lat": -34.9,
+  "lon": -56.217,
+  "size": "Medium",
+  "type": "Coastal breakwater"
+ },
+ {
+  "name": "Thanh Ho Chi Minh",
+  "country": "Vietnam",
+  "lat": 10.767,
+  "lon": 106.717,
+  "size": "Medium",
+  "type": "River natural"
+ },
+ {
+  "name": "Al Mukha",
+  "country": "Yemen",
+  "lat": 13.317,
+  "lon": 43.25,
+  "size": "Medium",
+  "type": "Canal or lake"
+ },
+ {
+  "name": "Ras Isa Marine Terminal",
+  "country": "Yemen",
+  "lat": 15.133,
+  "lon": 42.6,
+  "size": "Large",
+  "type": "U"
+ }
+]

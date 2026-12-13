@@ -1,0 +1,17 @@
+[
+ {"name":"Ukraine War","parties":"Russia vs Ukraine","since":"2022-02","intensity":5,"note":"Full-scale invasion; active front across eastern and southern Ukraine.","lat":49.000,"lon":32.000},
+ {"name":"Gaza–Israel War","parties":"Israel vs Hamas / PIJ","since":"2023-10","intensity":5,"note":"High-intensity urban combat and regional escalation risk.","lat":31.420,"lon":34.370},
+ {"name":"Sudan Civil War","parties":"Sudanese Armed Forces vs RSF","since":"2023-04","intensity":5,"note":"Nationwide civil war with famine and mass displacement.","lat":15.500,"lon":32.500},
+ {"name":"Myanmar Civil War","parties":"Junta vs resistance forces","since":"2021-02","intensity":4,"note":"Post-coup insurgency across multiple states.","lat":21.900,"lon":96.100},
+ {"name":"Sahel Insurgency","parties":"Juntas vs JNIM / ISGS","since":"2012-01","intensity":4,"note":"Cross-border jihadist insurgency in Mali, Burkina Faso and Niger.","lat":15.000,"lon":-1.000},
+ {"name":"Eastern DRC Conflict","parties":"FARDC vs M23 / ADF","since":"2021-11","intensity":4,"note":"M23 offensive and militia violence in North Kivu.","lat":-1.700,"lon":29.200},
+ {"name":"Syria Transition Violence","parties":"State forces vs remnants / militias","since":"2024-12","intensity":4,"note":"Post-regime transition; localized clashes and Israeli strikes.","lat":35.000,"lon":38.500},
+ {"name":"Yemen Conflict","parties":"Houthi movement vs coalition / government","since":"2014-09","intensity":4,"note":"Protracted war plus Red Sea shipping attacks.","lat":15.300,"lon":44.200},
+ {"name":"Somalia Insurgency","parties":"SNA vs al-Shabaab","since":"2006-01","intensity":3,"note":"Insurgent control of rural areas and periodic urban attacks.","lat":5.100,"lon":45.900},
+ {"name":"Haiti Gang Crisis","parties":"State vs armed gangs","since":"2021-07","intensity":4,"note":"Capital largely controlled by armed coalitions; multinational mission.","lat":18.600,"lon":-72.300},
+ {"name":"Kashmir Line of Control","parties":"India vs Pakistan","since":"1947-10","intensity":3,"note":"Long-running territorial dispute with periodic cross-border fire.","lat":34.100,"lon":74.800},
+ {"name":"Taiwan Strait Tension","parties":"China vs Taiwan / US","since":"2020-01","intensity":3,"note":"Military exercises, ADIZ incursions and blockade scenarios.","lat":24.500,"lon":119.500},
+ {"name":"Korean DMZ Standoff","parties":"North Korea vs South Korea / UN","since":"1953-07","intensity":2,"note":"Armistice line; periodic artillery and missile posturing.","lat":38.300,"lon":127.200},
+ {"name":"South China Sea Disputes","parties":"China vs Philippines / Vietnam / Malaysia","since":"2013-01","intensity":2,"note":"Gray-zone maritime confrontations around contested features.","lat":10.000,"lon":114.000},
+ {"name":"Libya Fragmentation","parties":"Tripoli government vs eastern forces","since":"2011-02","intensity":2,"note":"Ceasefire holds unevenly; militia clashes and foreign involvement.","lat":32.000,"lon":13.000}
+]

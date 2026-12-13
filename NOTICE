@@ -1,0 +1,35 @@
+# NOTICE — data attribution
+
+QIANLIYAN (千里眼) is an original Go implementation. Its repository conventions
+follow PwnCamera (ctkqiang / 哪吒网络安全, GPL-3.0); no source code is copied.
+
+## Embedded datasets
+
+- **World land mask** — derived from Natural Earth `ne_110m_land`
+  (public domain). Rasterised at 0.5° by `tools/genmask`.
+- **Ports subset** — derived from the NGA World Port Index (U.S. Government
+  work, public domain), compacted by `tools/gencatalog`. 245 medium/large ports.
+- **Airports** — derived from OurAirports (public domain). Large airports with
+  scheduled service and an IATA code, 1,170 records.
+- **CCTV catalogue** — a 185-entry subset of public camera feeds. Names,
+  coordinates and links remain the property of the providers (Caltrans,
+  Ontario 511, TfL JamCams, WorldCams and others). QIANLIYAN stores metadata
+  only and opens the provider's page in a browser.
+- **Military bases, conflicts and no-go zones** — curated from public reporting
+  and open sources. Coordinates are approximate, deliberately not authoritative,
+  and included for situational context only.
+
+## Live feeds
+
+- **OpenSky Network** — anonymous API access is subject to OpenSky's terms and
+  credit limits; respect the license for your use case.
+- **adsb.lol** — community ADS-B mirror; respect its acceptable-use policy and
+  rate limits.
+- **CelesTrak** — public TLE distribution; no warranty of accuracy.
+- **USGS** — earthquake feeds are U.S. Government work (public domain).
+- **NASA EONET** — NASA open data; attribution requested.
+- **NOAA/NWS** — U.S. Government work (public domain); alerts are not a
+  substitute for official warnings.
+
+Users are responsible for complying with each upstream's terms. QIANLIYAN does
+not bypass authentication, scrape restricted content, or store credentials.
