@@ -52,8 +52,12 @@ product.
   severity and proximity, an intelligence wire, a command palette and a
   boot/acquisition sequence. The world view is deliberately strategic: civil
   traffic and static infrastructure fade in as you zoom toward a region.
-- **Survives the network.** Every live layer caches its last good payload, falls
-  back visibly as `CACHED`, and says `OFFLINE` when there is nothing left.
+- **World news wire.** Six public RSS/Atom feeds (BBC World, Al Jazeera, NPR
+  World, UN News, DW World, ReliefWeb) are deduplicated, classified and cached.
+  Press `N` for the full wire; a rotating news line sits above the footer.
+- **Survives the network.** Every live layer and the news envelope cache their
+  last good payload, fall back visibly as `CACHED`, and say `OFFLINE` when there
+  is nothing left.
 - **Machine-friendly.** One-shot frames, SVG snapshots, Markdown/JSON briefs,
   JSONL watch mode, stable exit codes, `NO_COLOR` support.
 - **Deterministic demo.** `qianliyan demo` runs entirely offline with synthetic
@@ -116,6 +120,7 @@ qianliyan demo                           # synthetic data, works on a plane
 qianliyan demo --once --width 140 --height 42 --plain
 qianliyan layers                         # sensor catalogue + track counts
 qianliyan feeds                          # source health, latency, cache state
+qianliyan news --limit 10                # world headline wire
 qianliyan brief --out auto               # Markdown brief in ~/.qianliyan/reports
 qianliyan watch --min-severity 4         # headless alert watch (JSONL optional)
 qianliyan theme nvg                      # preview a shader
@@ -158,7 +163,8 @@ qianliyan demo --once --svg frame.svg
 | `P` | pause feed refreshes |
 | `S` / `E` | SVG snapshot / Markdown brief |
 | `O` | open the target's source in a browser |
-| `G` or `/` | command palette (`goto`, `layer`, `mode`, `target`, …) |
+| `N` | world news wire overlay |
+| `G` or `/` | command palette (`goto`, `layer`, `mode`, `target`, news, …) |
 | `?` | operator manual |
 | `Q` / `Ctrl-C` | abort |
 
@@ -200,6 +206,26 @@ Every live source has a cache envelope under `~/.qianliyan/cache`; a failed
 fetch never blanks the globe. The inspector shows `CACHED`/`OFFLINE` and the
 source age. Live data is public OSINT, display-grade, not targeting-grade.
 
+### World news wire
+
+Headlines are text intelligence, not map markers: a dateline is not a precise
+coordinate, so the console never invents a marker for an article. The wire pulls
+public RSS/Atom feeds every 10 minutes and caches the envelope in
+`~/.qianliyan/headlines.json`.
+
+| Source | Feed |
+| --- | --- |
+| BBC World | `feeds.bbci.co.uk/news/world/rss.xml` |
+| Al Jazeera | `www.aljazeera.com/xml/rss/all.xml` |
+| NPR World | `feeds.npr.org/1004/rss.xml` |
+| UN News | `news.un.org/feed/subscribe/en/news/all/rss.xml` |
+| DW World | `rss.dw.com/rdf/rss-en-world` |
+| ReliefWeb | `reliefweb.int/updates/rss.xml` |
+
+The CLI equivalent is `qianliyan news [--limit n] [--category CONFLICT]
+[--offline] [--demo] [--json]`. In the TUI, `N` opens the scrollable wire,
+`Enter` opens the selected article, and `R` refreshes it.
+
 ### Failure modes we design for
 
 - **OpenSky quota.** The global snapshot is one request but anonymous access is
@@ -223,6 +249,7 @@ source age. Live data is public OSINT, display-grade, not targeting-grade.
 | `demo` | synthetic data, offline, labelled DEMO |
 | `layers` | fetch every selected layer and print the catalogue |
 | `feeds` | source health probe ordered by failure then latency |
+| `news` | world RSS/Atom headline wire with filters and JSON |
 | `brief` | Markdown/JSON situation report |
 | `watch` | headless severity-filtered signal watch (JSONL) |
 | `cache` | status / list / show / clear / path |
@@ -249,11 +276,11 @@ network, geometry and state, and every shared primitive has one owner.
 │   ├── functions/                 # one file per CLI command
 │   ├── geo/                       # projection, great-circle, geohash, TLE/J2
 │   ├── man/                       # embedded manual pages
-│   ├── model/                     # entities, layers, view, options
-│   ├── network/feeds/             # HTTP clients + parsers + demo + wire
+│   ├── model/                     # entities, layers, news, view, options
+│   ├── network/feeds/             # HTTP clients + parsers + demo + news + wire
 │   ├── pipeline/                  # layer state machine (TUI + CLI share it)
 │   ├── report/                    # Markdown/JSON brief
-│   ├── storage/                   # paths, cache, catalogs, session log
+│   ├── storage/                   # paths, cache, catalogs, news cache, session log
 │   ├── tui/                       # canvas, globe, layout, input, themes
 │   ├── utilities/                 # colour, tables, width, logging
 │   └── version/                   # build provenance
@@ -264,7 +291,8 @@ network, geometry and state, and every shared primitive has one owner.
 ├── docs/ARCHITECTURE.md           # package map + render flow
 ├── assets/                        # logo + generated screenshots
 ├── makefile
-└── .github/workflows/             # CI + tagged releases
+├── .github/workflows/             # GitHub CI, coverage, vuln scan, releases
+└── .gitlab-ci.yml                 # GitLab lint, test, smoke, cross, release
 ```
 
 Data flow: `feeds` produces entities → `pipeline` applies status/cache semantics
@@ -314,6 +342,7 @@ Runtime layout:
 ├── cache/        # per-layer JSON envelopes, atomic writes, 0600
 ├── snapshots/    # SVG frames
 ├── reports/      # Markdown briefs
+├── headlines.json# world news envelope (atomic, 0600)
 └── logs/         # session flight recorders
 ```
 
@@ -338,11 +367,26 @@ Test coverage focuses on the parts that are easy to get wrong:
 - demo determinism, wire ordering, severity filtering
 - frame rendering at 24×10 through 200×60, every shader, every overlay
 - SVG well-formedness and output escaping
+- RSS/RDF/Atom parsing, headline classification, source diversity, news cache
 - the end-to-end CLI (`tests/cli_smoke.sh`) with no network
 
-CI runs gofmt, vet, build and tests on Linux/macOS/Windows, race tests on Linux,
-the CLI smoke test against a real binary, and the full cross-build matrix.
-Tagged releases attach compressed binaries and SHA-256 checksums.
+GitHub Actions runs gofmt, vet, build and tests on Linux/macOS/Windows, race
+tests and coverage on Linux, govulncheck, the CLI smoke test against a real
+binary, and the full cross-build matrix. `.gitlab-ci.yml` mirrors lint, race
+tests with coverage, smoke, cross-build and tagged releases. Tagged GitHub
+releases attach compressed binaries, SHA-256 checksums and signed build
+provenance; GitLab releases link the cross-build artifact bundle.
+
+## 支持 / Support
+
+如果您觉得本项目对您有帮助，欢迎请我喝杯咖啡。
+
+<p align="center">
+  <strong>微信扫码捐赠</strong><br><br>
+  <img src="assets/donation-qr.png" alt="微信扫码捐赠" width="240">
+</p>
+
+您的支持是我持续维护和改进的动力。
 
 ## Credits
 

@@ -148,3 +148,30 @@ func TestReportWriteAutoPath(t *testing.T) {
 		t.Fatalf("report path = %q", path)
 	}
 }
+
+func TestHeadlineCacheRoundTrip(t *testing.T) {
+	t.Setenv("QIANLIYAN_HOME", t.TempDir())
+	items := []model.Headline{
+		{Title: "Test headline", Source: "Test", Category: "WORLD", Severity: 1},
+		{Title: "Second headline", Source: "Test", Category: "CONFLICT", Severity: 3},
+	}
+	if err := storage.WriteHeadlines(storage.HeadlineEnvelope{FetchedAt: time.Now().UTC(), Items: items}); err != nil {
+		t.Fatalf("write headlines: %v", err)
+	}
+	envelope, err := storage.ReadHeadlines()
+	if err != nil {
+		t.Fatalf("read headlines: %v", err)
+	}
+	if len(envelope.Items) != 2 || envelope.Items[1].Title != "Second headline" {
+		t.Fatalf("unexpected envelope: %+v", envelope)
+	}
+	if runtime.GOOS != "windows" {
+		info, err := os.Stat(storage.HeadlinePath())
+		if err != nil {
+			t.Fatal(err)
+		}
+		if info.Mode().Perm() != 0o600 {
+			t.Fatalf("headline cache mode = %o", info.Mode().Perm())
+		}
+	}
+}

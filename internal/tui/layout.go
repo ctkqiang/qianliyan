@@ -23,6 +23,8 @@ type Layout struct {
 	RightInner Rect
 	FooterKeys Rect
 	Ticker     Rect
+	NewsTicker Rect
+	ShowNews   bool
 }
 
 // ComputeLayout picks the widest useful three-pane arrangement, degrading to a
@@ -36,11 +38,14 @@ func ComputeLayout(width, height int) Layout {
 
 	headerHeight := 2
 	footerHeight := 2
+	if height >= 30 {
+		footerHeight = 3
+	}
 	if height < 22 {
 		headerHeight = 1
 	}
 	if height < 20 {
-		footerHeight = 1
+		footerHeight = 2
 	}
 	if height < 16 {
 		headerHeight = 1
@@ -105,6 +110,10 @@ func ComputeLayout(width, height int) Layout {
 	layout.Ticker = Rect{X: layout.Footer.X + 1, Y: layout.Footer.Y + 1, W: layout.Footer.W - 2, H: 1}
 	if footerHeight == 1 {
 		layout.Ticker = Rect{X: layout.Footer.X + 1, Y: layout.Footer.Y, W: layout.Footer.W - 2, H: 1}
+	}
+	if footerHeight >= 3 {
+		layout.ShowNews = true
+		layout.NewsTicker = Rect{X: layout.Footer.X + 1, Y: layout.Footer.Y + 2, W: layout.Footer.W - 2, H: 1}
 	}
 	return layout
 }

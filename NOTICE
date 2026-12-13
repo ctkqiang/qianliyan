@@ -19,6 +19,13 @@ follow PwnCamera (ctkqiang / 哪吒网络安全, GPL-3.0); no source code is cop
   and open sources. Coordinates are approximate, deliberately not authoritative,
   and included for situational context only.
 
+## News feeds
+
+- **BBC World**, **Al Jazeera**, **NPR World**, **UN News**, **DW World** and
+  **ReliefWeb** provide public RSS/Atom headlines. QIANLIYAN stores headline
+  text and a link only; article bodies remain the publishers' property. Respect
+  each publisher's terms and do not redistribute full articles.
+
 ## Live feeds
 
 - **OpenSky Network** — anonymous API access is subject to OpenSky's terms and

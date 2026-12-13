@@ -74,6 +74,14 @@ func Brief(args []string) error {
 	}
 	states := pipeline.SyncAll(ctx, options.config(), client)
 
+	headlines := feeds.DemoHeadlines()
+	if !options.demo {
+		news := feeds.SyncHeadlines(ctx, client, options.offline, 40)
+		if len(news.Items) > 0 {
+			headlines = news.Items
+		}
+	}
+
 	signals := feeds.BuildWire(states, 120)
 	filtered := make([]model.Signal, 0, len(signals))
 	for _, signal := range signals {
@@ -91,6 +99,7 @@ func Brief(args []string) error {
 		Demo:      options.demo,
 		Layers:    states,
 		Signals:   filtered,
+		Headlines: headlines,
 	}
 
 	if options.json {

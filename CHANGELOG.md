@@ -4,6 +4,19 @@ All notable changes to QIANLIYAN are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow
 semantic versioning.
 
+## [0.2.0] — 2026-12-14
+
+### Added
+
+- World news wire: BBC World, Al Jazeera, NPR World, UN News, DW World and
+  ReliefWeb RSS/Atom ingestion with keyword classification, source diversity,
+  atomic cache and offline fallback.
+- `qianliyan news` with filters, URLs, demo mode and JSON output.
+- TUI `N` news overlay, rotating footer newswire and article opening.
+- News headlines in Markdown/JSON briefs.
+- RSS/RDF/Atom parser, classification, diversity and cache tests.
+- GitHub/GitLab CI/CD hardening and release provenance.
+
 ## [0.1.0] — 2026-12-13
 
 Initial release: a terminal-native geospatial ISR console.

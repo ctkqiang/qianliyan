@@ -103,23 +103,42 @@ func renderOnce(options model.ConsoleOptions, parsed consoleArgs) error {
 	defer cancel()
 
 	cfg := pipeline.ConfigFromOptions(options)
-	states := pipeline.SyncAll(ctx, cfg, feeds.NewClient())
+	client := feeds.NewClient()
+	states := pipeline.SyncAll(ctx, cfg, client)
+
+	headlines := feeds.DemoHeadlines()
+	newsUpdated := time.Now().UTC()
+	newsSources := 1
+	newsErr := ""
+	if !options.Demo {
+		news := feeds.SyncHeadlines(ctx, client, options.Offline, 40)
+		headlines = news.Items
+		newsUpdated = news.FetchedAt
+		newsSources = news.Sources
+		if news.Err != nil && len(news.Items) == 0 {
+			newsErr = news.Err.Error()
+		}
+	}
 
 	state := tui.FrameState{
-		Opts:     options,
-		Layers:   states,
-		View:     options.View,
-		Mode:     options.Mode,
-		Wire:     feeds.BuildWire(states, 60),
-		Now:      time.Now().UTC(),
-		Started:  time.Now().Add(-3 * time.Minute),
-		Frame:    42,
-		FPS:      10,
-		Offline:  options.Offline,
-		Demo:     options.Demo,
-		InFlight: map[model.LayerID]bool{},
-		Focus:    tui.FocusGlobe,
-		Boot:     false,
+		Opts:        options,
+		Layers:      states,
+		View:        options.View,
+		Mode:        options.Mode,
+		Wire:        feeds.BuildWire(states, 60),
+		Now:         time.Now().UTC(),
+		Started:     time.Now().Add(-3 * time.Minute),
+		Frame:       42,
+		FPS:         10,
+		Offline:     options.Offline,
+		Demo:        options.Demo,
+		InFlight:    map[model.LayerID]bool{},
+		Focus:       tui.FocusGlobe,
+		Boot:        false,
+		Headlines:   headlines,
+		NewsUpdated: newsUpdated,
+		NewsSources: newsSources,
+		NewsError:   newsErr,
 	}
 	canvas := tui.RenderFrame(state, width, height)
 

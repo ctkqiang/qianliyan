@@ -66,6 +66,15 @@ type FrameState struct {
 	Demo    bool
 	Paused  bool
 	LogPath string
+
+	Headlines    []model.Headline
+	NewsIndex    int
+	NewsOverlay  bool
+	NewsCursor   int
+	NewsInFlight bool
+	NewsError    string
+	NewsUpdated  time.Time
+	NewsSources  int
 }
 
 // RenderFrame composes the whole screen. It is pure: no globals, no clock reads
@@ -110,6 +119,9 @@ func RenderFrame(state FrameState, width, height int) *Canvas {
 	}
 	if !layout.ShowRight && state.Focus == FocusWire && !state.Help && !state.PaletteActive {
 		drawWireOverlay(canvas, layout, state, theme)
+	}
+	if state.NewsOverlay && !state.Help && !state.PaletteActive {
+		drawNewsOverlay(canvas, state, theme)
 	}
 	if state.PaletteActive {
 		drawPalette(canvas, layout, state, theme)
@@ -345,6 +357,10 @@ func drawFooter(canvas *Canvas, layout Layout, state FrameState, theme Theme) {
 	if rightX > ticker.X+10 {
 		canvas.Text(rightX, ticker.Y, right, Style{Fg: theme.Dim, Bg: theme.PanelAlt})
 	}
+
+	if layout.ShowNews {
+		drawNewsTicker(canvas, layout.NewsTicker, state, theme)
+	}
 }
 
 type hint struct {
@@ -371,7 +387,7 @@ func footerHints(state FrameState) []hint {
 		return []hint{
 			{"←↑↓→", "SLEW"}, {"+/-", "ZOOM"}, {"SPACE", "AUTO"},
 			{"V", "MODE"}, {"T", "TGT"}, {"R", "SYNC"},
-			{"?", "HELP"}, {"Q", "QUIT"},
+			{"N", "NEWS"}, {"?", "HELP"}, {"Q", "QUIT"},
 		}
 	}
 }
@@ -527,6 +543,7 @@ func drawHelp(canvas *Canvas, state FrameState, theme Theme) {
 		{"G / /", "goto or command palette"},
 		{"R / SHIFT+R", "sync layer / all layers"},
 		{"P", "pause feed refreshes"},
+		{"N", "world news wire"},
 		{"S", "snapshot SVG"},
 		{"E", "export brief"},
 		{"O", "open sensor URL"},
@@ -846,4 +863,142 @@ func drawWireOverlay(canvas *Canvas, layout Layout, state FrameState, theme Them
 		panel.Text(9, row, utilities.PadRight(signal.Code, 4), Style{Fg: theme.SeverityColor(signal.Severity), Bg: bg, Bold: true})
 		panel.Text(14, row, utilities.Truncate(signal.Text, width-16), Style{Fg: theme.Text, Bg: bg})
 	}
+}
+
+func headlineColor(category string, theme Theme) string {
+	switch category {
+	case "CONFLICT":
+		return theme.Bad
+	case "DISASTER":
+		return theme.Warn
+	case "CYBER":
+		return theme.Accent2
+	case "HUMANITARIAN":
+		return theme.Info
+	case "POLITICAL":
+		return theme.Accent
+	case "ECONOMY":
+		return theme.Good
+	default:
+		return theme.Dim
+	}
+}
+
+// drawNewsTicker is the ambient world-news line. It cycles independently of the
+// signal ticker; N opens the full wire.
+func drawNewsTicker(canvas *Canvas, rect Rect, state FrameState, theme Theme) {
+	if rect.Empty() {
+		return
+	}
+	canvas.Fill(Rect{X: rect.X, Y: rect.Y, W: rect.W, H: 1}, Style{Bg: theme.PanelAlt})
+	label := "NEWSWIRE"
+	x := canvas.Text(rect.X+1, rect.Y, label, Style{Fg: theme.Accent, Bg: theme.PanelAlt, Bold: true})
+
+	right := "N  ALL"
+	rightWidth := utilities.Width(right)
+	rightX := rect.X + rect.W - rightWidth - 1
+	if rightX > x+8 {
+		canvas.Text(rightX, rect.Y, right, Style{Fg: theme.Border, Bg: theme.PanelAlt})
+	}
+
+	available := rightX - x - 3
+	if available < 10 {
+		return
+	}
+	if len(state.Headlines) == 0 {
+		message := "ACQUIRING WORLD NEWS…"
+		if state.NewsError != "" {
+			message = "NEWSWIRE OFFLINE · PRESS N FOR DETAIL"
+		}
+		canvas.Text(x+2, rect.Y, utilities.Truncate(message, available), Style{Fg: theme.Dim, Bg: theme.PanelAlt})
+		return
+	}
+	headline := state.Headlines[clampIndex(state.NewsIndex, len(state.Headlines))]
+	prefix := headline.Source + " · " + headline.Category + " · "
+	x = canvas.Text(x+2, rect.Y, utilities.Truncate(prefix, available), Style{Fg: headlineColor(headline.Category, theme), Bg: theme.PanelAlt})
+	remaining := rightX - x - 2
+	if remaining > 5 {
+		canvas.Text(x, rect.Y, utilities.Truncate(headline.Title, remaining), Style{Fg: theme.Text, Bg: theme.PanelAlt})
+	}
+}
+
+// drawNewsOverlay is the full world wire: source, category, timestamp and
+// headline, with the article URL opened only on explicit confirmation.
+func drawNewsOverlay(canvas *Canvas, state FrameState, theme Theme) {
+	width := minInt(96, canvas.Width()-6)
+	height := minInt(30, canvas.Height()-6)
+	if desired := len(state.Headlines) + 6; desired < height {
+		height = desired
+	}
+	if height < 14 {
+		height = 14
+	}
+	if width < 40 || height < 10 {
+		return
+	}
+	x := (canvas.Width() - width) / 2
+	y := (canvas.Height() - height) / 2
+	panel := canvas.Sub(x, y, width, height)
+	panel.Fill(panel.Bounds(), Style{Bg: theme.PanelAlt})
+	title := "NEWSWIRE // WORLD INTELLIGENCE"
+	if state.Demo {
+		title = "NEWSWIRE // DEMO WIRE"
+	}
+	panel.BoxDouble(panel.Bounds(), Style{Fg: theme.Accent, Bg: theme.PanelAlt}, title)
+
+	header := "TIME  SOURCE       CATEGORY     HEADLINE"
+	panel.Text(2, 1, header, Style{Fg: theme.Border, Bg: theme.PanelAlt})
+	panel.HLine(2, 2, width-4, '─', Style{Fg: theme.BorderDim, Bg: theme.PanelAlt})
+
+	listHeight := height - 5
+	if listHeight < 3 {
+		listHeight = 3
+	}
+	if len(state.Headlines) == 0 {
+		message := "ACQUIRING WORLD NEWS…"
+		if state.NewsError != "" {
+			message = "NO HEADLINES — " + state.NewsError
+		}
+		for index, line := range utilities.Wrap(message, width-8) {
+			if index >= listHeight {
+				break
+			}
+			panel.Text(2, 3+index, line, Style{Fg: theme.Dim, Bg: theme.PanelAlt})
+		}
+	} else {
+		cursor := clampIndex(state.NewsCursor, len(state.Headlines))
+		start := 0
+		if len(state.Headlines) > listHeight {
+			start = cursor - listHeight/2
+			if start < 0 {
+				start = 0
+			}
+			if start+listHeight > len(state.Headlines) {
+				start = len(state.Headlines) - listHeight
+			}
+		}
+		for offset := 0; offset < listHeight && start+offset < len(state.Headlines); offset++ {
+			index := start + offset
+			headline := state.Headlines[index]
+			row := 3 + offset
+			bg := theme.PanelAlt
+			if index == cursor {
+				panel.Fill(Rect{X: 1, Y: row, W: width - 2, H: 1}, Style{Bg: theme.Panel})
+				bg = theme.Panel
+			}
+			when := utilities.FormatHeadlineTime(headline.Published)
+			panel.Text(2, row, when, Style{Fg: theme.Border, Bg: bg})
+			panel.Text(8, row, utilities.PadRight(utilities.Truncate(headline.Source, 11), 11), Style{Fg: theme.Text, Bg: bg})
+			panel.Text(20, row, utilities.PadRight(utilities.Truncate(headline.Category, 11), 11), Style{Fg: headlineColor(headline.Category, theme), Bg: bg, Bold: true})
+			panel.Text(32, row, utilities.Truncate(headline.Title, width-35), Style{Fg: theme.Text, Bg: bg})
+		}
+	}
+
+	footer := "↑↓ MOVE   ENTER OPEN   R REFRESH   ESC CLOSE"
+	panel.Text(2, height-2, footer, Style{Fg: theme.Border, Bg: theme.PanelAlt})
+	right := fmt.Sprintf("%d ITEMS", len(state.Headlines))
+	if state.NewsUpdated != (time.Time{}) {
+		right += " · " + utilities.FormatAge(time.Since(state.NewsUpdated))
+	}
+	panel.TextRight(2, height-2, width-4, right, Style{Fg: theme.Border, Bg: theme.PanelAlt})
 }

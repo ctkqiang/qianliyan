@@ -83,6 +83,10 @@ check "layers offline uses cache or static" "SENSOR CATALOGUE" "$BIN" layers --o
 check "feeds demo reports active" "ACTIVE" "$BIN" feeds --demo
 check "feeds json includes latency" '"latency_ms"' "$BIN" feeds --demo --json
 check "feeds offline runs" "FEED HEALTH" "$BIN" feeds --offline
+check "news demo renders the wire" "WORLD NEWS WIRE" "$BIN" news --demo
+check "news demo filters category" "CONFLICT" "$BIN" news --demo --category CONFLICT
+check "news json contains items" '"items"' "$BIN" news --demo --json
+check "help news renders manual" "RSS/Atom" "$BIN" help news
 check "brief demo renders markdown" "# QIANLIYAN" "$BIN" brief --demo
 check "brief demo json includes signals" '"signals"' "$BIN" brief --demo --json
 check "brief writes to a file" "Brief written" "$BIN" brief --demo --out "$QIANLIYAN_HOME/sitrep.md"
@@ -105,6 +109,8 @@ check_fails "globe rejects positional args" "$BIN" globe --once extra
 check_fails "layers rejects unknown option" "$BIN" layers --bogus
 check_fails "brief --out without value rejected" "$BIN" brief --out
 check_fails "watch invalid severity rejected" "$BIN" watch --min-severity 9
+check_fails "news invalid limit rejected" "$BIN" news --limit 0
+check_fails "news invalid source usage rejected" "$BIN" news --limit 5 --source
 
 echo
 if [ "$failures" -eq 0 ]; then

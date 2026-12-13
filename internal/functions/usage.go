@@ -32,6 +32,7 @@ func Usage() {
 		{"INTELLIGENCE", []string{
 			"layers     sensor catalogue with live counts",
 			"feeds      probe every source and report latency",
+			"news       world RSS/Atom headline wire",
 			"brief      export a Markdown/JSON ISR brief",
 			"watch      headless severity-3+ signal watch",
 		}},
@@ -59,6 +60,7 @@ func Usage() {
 	utilities.Code("qianliyan globe --mode nvg --all")
 	utilities.Code("qianliyan demo --once --width 140 --height 42")
 	utilities.Code("qianliyan layers --offline")
+	utilities.Code("qianliyan news --limit 10 --category CONFLICT")
 	utilities.Code("qianliyan brief --out auto")
 	utilities.Code("qianliyan watch --min-severity 4")
 	utilities.Println()

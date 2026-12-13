@@ -7,6 +7,7 @@ import (
 	"time"
 
 	"github.com/ctkqiang/qianliyan/internal/model"
+	"github.com/ctkqiang/qianliyan/internal/network/feeds"
 	"github.com/ctkqiang/qianliyan/internal/pipeline"
 	"github.com/ctkqiang/qianliyan/internal/tui"
 	"github.com/ctkqiang/qianliyan/internal/utilities"
@@ -116,6 +117,7 @@ func Theme(args []string) error {
 		Opts: options, Layers: states, View: options.View, Mode: mode,
 		Wire: nil, Now: time.Now().UTC(), Started: time.Now().Add(-2 * time.Minute),
 		Frame: 42, FPS: 10, InFlight: map[model.LayerID]bool{}, Boot: false,
+		Headlines: feeds.DemoHeadlines(), NewsUpdated: time.Now().UTC(), NewsSources: 1,
 	}
 	canvas := tui.RenderFrame(state, width, height)
 	useANSI := ansi || (!plain && utilities.ColorEnabled())

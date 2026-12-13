@@ -41,3 +41,18 @@ func Plural(count int, singular, plural string) string {
 	}
 	return fmt.Sprintf("%d %s", count, plural)
 }
+
+// FormatHeadlineTime is the news wire's compact timestamp: HH:MM for today,
+// "Jan02" for older items. Without the date, yesterday's 12:00 looks newer than
+// today's 11:33.
+func FormatHeadlineTime(at time.Time) string {
+	if at.IsZero() {
+		return "—"
+	}
+	at = at.UTC()
+	now := time.Now().UTC()
+	if at.Year() == now.Year() && at.YearDay() == now.YearDay() {
+		return at.Format("15:04")
+	}
+	return at.Format("Jan02")
+}

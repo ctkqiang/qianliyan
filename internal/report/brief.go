@@ -28,6 +28,7 @@ type Brief struct {
 	Demo      bool               `json:"demo"`
 	Layers    []model.LayerState `json:"layers"`
 	Signals   []model.Signal     `json:"signals"`
+	Headlines []model.Headline   `json:"headlines,omitempty"`
 	Selected  *model.Entity      `json:"selected,omitempty"`
 }
 
@@ -127,6 +128,24 @@ func Markdown(brief Brief) string {
 			builder.WriteString(fmt.Sprintf("| %s | %s | %d | %s |\n",
 				signal.Time.UTC().Format("15:04"), signal.Code, signal.Severity,
 				escapeMarkdown(signal.Text)))
+		}
+		builder.WriteString("\n")
+	}
+
+	builder.WriteString("## World news wire\n\n")
+	if len(brief.Headlines) == 0 {
+		builder.WriteString("_No headlines in the current envelope._\n\n")
+	} else {
+		builder.WriteString("| Time (UTC) | Source | Category | Headline |\n")
+		builder.WriteString("| --- | --- | --- | --- |\n")
+		limit := len(brief.Headlines)
+		if limit > 12 {
+			limit = 12
+		}
+		for _, headline := range brief.Headlines[:limit] {
+			builder.WriteString(fmt.Sprintf("| %s | %s | %s | %s |\n",
+				utilities.FormatHeadlineTime(headline.Published), escapeMarkdown(headline.Source),
+				escapeMarkdown(headline.Category), escapeMarkdown(headline.Title)))
 		}
 		builder.WriteString("\n")
 	}

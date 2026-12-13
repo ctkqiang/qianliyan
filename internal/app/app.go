@@ -21,6 +21,7 @@ var commandHandlers = map[string]utilities.CommandFunction{
 	"demo":    functions.Demo,
 	"layers":  functions.Layers,
 	"feeds":   functions.Feeds,
+	"news":    functions.News,
 	"brief":   functions.Brief,
 	"watch":   functions.Watch,
 	"cache":   functions.Cache,
@@ -35,7 +36,7 @@ var commandHandlers = map[string]utilities.CommandFunction{
 // their output stays clean.
 var bannerCommands = map[string]bool{
 	"help": true, "version": true, "layers": true, "feeds": true,
-	"cache": true, "theme": true, "man": true,
+	"news": true, "cache": true, "theme": true, "man": true,
 }
 
 func init() {

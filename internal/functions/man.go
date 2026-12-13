@@ -13,7 +13,7 @@ const manUsage = `Usage: qianliyan man [page]
 Read the embedded manual pages.
 
 Pages:
-  globe, demo, layers, feeds, brief, watch, cache, theme, keys, install
+  globe, demo, layers, feeds, news, brief, watch, cache, theme, keys, install
 
 Examples:
   qianliyan man

@@ -14,6 +14,7 @@ Complete keyboard map for `qianliyan globe` and `qianliyan demo`.
 | `/` or `:` | command palette |
 | `G` | command palette prefilled with `goto ` |
 | `B` | replay boot sequence |
+| `N` | world news wire overlay |
 
 ## Globe
 
@@ -22,7 +23,7 @@ Complete keyboard map for `qianliyan globe` and `qianliyan demo`.
 | `↑ ↓ ← →` | slew 2° (SHIFT for 0.5°) |
 | `+` / `-` | zoom in/out (0.7 – 4.0) |
 | `SPACE` | toggle auto-orbit |
-| `0` | reset view to 24N 45E |
+| `0` | reset view to 0N 20E |
 | `V` | cycle shader |
 | `1` … `9` | toggle sensor layer by index |
 | `T` / `SHIFT-T` | lock next / previous target |
@@ -53,6 +54,17 @@ Complete keyboard map for `qianliyan globe` and `qianliyan demo`.
 | `ENTER` | lock the signal's entity on the globe |
 | `C` | centre on the signal |
 
+## News wire
+
+| Key | Action |
+| --- | --- |
+| `N` | open / close the wire |
+| `↑ ↓` | move through headlines |
+| `PGUP` / `PGDN` | page |
+| `ENTER` / `O` | open the article in a browser |
+| `R` | refresh headlines |
+| `ESC` | close |
+
 ## Command palette
 
 | Command | Effect |
@@ -66,6 +78,7 @@ Complete keyboard map for `qianliyan globe` and `qianliyan demo`.
 | `refresh all` | sync live layers |
 | `snapshot`, `export` | write SVG / Markdown |
 | `open` | open the target URL |
+| `news` | open the world news wire |
 | `pause`, `resume` | freeze feed refreshes |
 | `help`, `quit` | overlays / exit |
 

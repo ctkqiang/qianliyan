@@ -31,8 +31,8 @@ inside a pipe or CI, use `--once`; for synthetic data, use `qianliyan demo`.
 ## Keys
 
 See `qianliyan man keys`. The fastest path: arrows slew, `+/-` zoom, `V` changes
-shader, `T` locks the next target, `/` opens the command palette, `?` opens the
-manual inside the console.
+shader, `T` locks the next target, `N` opens the world news wire, `/` opens the
+command palette, `?` opens the manual inside the console.
 
 ## Notes
 

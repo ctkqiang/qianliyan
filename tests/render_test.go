@@ -28,6 +28,7 @@ func baseFrame(t *testing.T, states []model.LayerState) tui.FrameState {
 		Wire: feeds.BuildWire(states, 60), Now: time.Date(2026, 12, 13, 0, 0, 0, 0, time.UTC),
 		Started: time.Date(2026, 12, 13, 0, 0, 0, 0, time.UTC), Frame: 42, FPS: 10,
 		InFlight: map[model.LayerID]bool{}, Demo: true, Offline: true,
+		Headlines: feeds.DemoHeadlines(), NewsUpdated: time.Now().UTC(), NewsSources: 1,
 	}
 }
 
@@ -90,6 +91,7 @@ func TestRenderOverlays(t *testing.T) {
 		},
 		"toast":      func(state *tui.FrameState) { state.Toast = "FEED DEGRADED"; state.ToastLevel = "warn" },
 		"wire-modal": func(state *tui.FrameState) { state.Focus = tui.FocusWire },
+		"news":       func(state *tui.FrameState) { state.NewsOverlay = true },
 	}
 	for name, mutate := range cases {
 		state := baseFrame(t, states)
@@ -98,6 +100,23 @@ func TestRenderOverlays(t *testing.T) {
 		if lines := frame.Plain(); len(lines) != 30 {
 			t.Fatalf("%s overlay produced %d lines", name, len(lines))
 		}
+	}
+}
+
+func TestNewsWireRendering(t *testing.T) {
+	states := demoStates(t)
+	state := baseFrame(t, states)
+	state.NewsOverlay = true
+	frame := tui.RenderFrame(state, 120, 40)
+	plain := strings.Join(frame.Plain(), "\n")
+	if !strings.Contains(plain, "NEWSWIRE") || !strings.Contains(plain, "DEMO WIRE") {
+		t.Fatal("news overlay did not render the world wire")
+	}
+	if !strings.Contains(plain, "Ceasefire") {
+		t.Fatal("news overlay did not render a headline")
+	}
+	if !strings.Contains(plain, "N  ALL") {
+		t.Fatal("news footer row missing")
 	}
 }
 

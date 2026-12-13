@@ -7,11 +7,22 @@ on:
 
 permissions:
   contents: write
+  id-token: write
+  attestations: write
+
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
+run-name: release ${{ github.ref_name }}
 
 jobs:
   build:
     name: build (${{ matrix.os }}/${{ matrix.arch }})
     runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      CGO_ENABLED: "0"
     strategy:
       fail-fast: false
       matrix:
@@ -26,9 +37,9 @@ jobs:
           - { os: android, arch: arm64 }
           - { os: freebsd, arch: amd64 }
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
-      - uses: actions/setup-go@v5
+      - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
           cache: true
@@ -52,7 +63,7 @@ jobs:
             (cd dist && zip -q "${out}.zip" "${out}${ext}" && rm "${out}${ext}")
           fi
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: release-${{ matrix.os }}-${{ matrix.arch }}
           path: dist/*
@@ -63,8 +74,9 @@ jobs:
     name: publish
     needs: build
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/download-artifact@v4
+      - uses: actions/download-artifact@v8
         with:
           path: dist
           merge-multiple: true
@@ -74,6 +86,13 @@ jobs:
           cd dist
           sha256sum * > checksums.txt
           cat checksums.txt
+
+      - name: Attest build provenance
+        uses: actions/attest-build-provenance@v2
+        with:
+          subject-path: |
+            dist/*.tar.gz
+            dist/*.zip
 
       - uses: softprops/action-gh-release@v2
         with:

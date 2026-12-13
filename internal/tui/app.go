@@ -51,6 +51,17 @@ type App struct {
 	inFlight map[model.LayerID]bool
 	paused   bool
 
+	headlines    []model.Headline
+	newsIndex    int
+	newsCursor   int
+	newsOverlay  bool
+	newsInFlight bool
+	newsFetched  time.Time
+	newsErr      string
+	newsSources  int
+	newsCh       chan model.HeadlineResult
+	newsTickAt   time.Time
+
 	boot      bool
 	bootStart time.Time
 	bootDone  bool
@@ -93,6 +104,8 @@ func New(options model.ConsoleOptions) *App {
 		inFlight:      map[model.LayerID]bool{},
 		lastFeedError: map[model.LayerID]string{},
 		feedCh:        make(chan model.FeedResult, 32),
+		newsCh:        make(chan model.HeadlineResult, 4),
+		newsTickAt:    time.Now(),
 		boot:          !options.NoBoot,
 		started:       time.Now(),
 		fpsAt:         time.Now(),
@@ -114,6 +127,7 @@ func (a *App) Run(parent context.Context) (err error) {
 	defer cancel()
 	a.ctx = runContext
 	pipeline.LoadImmediate(a.ctx, a.cfg, a.layers, a.client)
+	a.initHeadlines()
 
 	screen, err := OpenScreen()
 	if err != nil {
@@ -137,6 +151,7 @@ func (a *App) Run(parent context.Context) (err error) {
 	}
 
 	a.startInitialFetches()
+	a.startNewsFetch(false)
 
 	ticker := time.NewTicker(100 * time.Millisecond)
 	defer ticker.Stop()
@@ -155,6 +170,8 @@ func (a *App) Run(parent context.Context) (err error) {
 			a.quit = true
 		case result := <-a.feedCh:
 			a.handleFeed(result)
+		case result := <-a.newsCh:
+			a.handleNews(result)
 		case key, ok := <-a.keys.Events():
 			if !ok {
 				a.quit = true
@@ -179,6 +196,70 @@ func (a *App) Run(parent context.Context) (err error) {
 		return utilities.ErrInterrupted
 	}
 	return nil
+}
+
+func (a *App) initHeadlines() {
+	if a.opts.Demo {
+		a.headlines = feeds.DemoHeadlines()
+		a.newsFetched = time.Now()
+		a.newsSources = 1
+		a.newsTickAt = time.Now()
+		return
+	}
+	envelope, err := storage.ReadHeadlines()
+	if err == nil && len(envelope.Items) > 0 {
+		a.headlines = envelope.Items
+		a.newsFetched = envelope.FetchedAt
+		a.newsTickAt = time.Now()
+	}
+}
+
+func (a *App) startNewsFetch(force bool) {
+	if a.opts.Demo || a.newsInFlight {
+		return
+	}
+	if !force && len(a.headlines) > 0 && !a.newsFetched.IsZero() &&
+		time.Since(a.newsFetched) < 10*time.Minute {
+		return
+	}
+	a.newsInFlight = true
+	go func() {
+		result := feeds.SyncHeadlines(a.ctx, a.client, a.opts.Offline, 120)
+		select {
+		case a.newsCh <- result:
+		case <-a.ctx.Done():
+		}
+	}()
+}
+
+func (a *App) handleNews(result model.HeadlineResult) {
+	a.newsInFlight = false
+	if len(result.Items) > 0 {
+		a.headlines = result.Items
+		a.newsFetched = result.FetchedAt
+		a.newsSources = result.Sources
+		a.newsErr = ""
+		a.newsIndex = 0
+		a.newsTickAt = time.Now()
+	}
+	if result.Err != nil {
+		a.newsErr = result.Err.Error()
+		if len(result.Items) > 0 {
+			a.setToast("NEWSWIRE: showing cached headlines", "warn")
+		} else {
+			a.setToast("NEWSWIRE OFFLINE — "+utilities.Truncate(result.Err.Error(), 64), "error")
+		}
+	}
+	if a.newsCursor >= len(a.headlines) {
+		a.newsCursor = maxInt(0, len(a.headlines)-1)
+	}
+	if a.log != nil {
+		status := "ok"
+		if result.Err != nil {
+			status = result.Err.Error()
+		}
+		a.log.Writef("news items=%d sources=%d cache=%v status=%s", len(result.Items), result.Sources, result.FromCache, status)
+	}
 }
 
 func (a *App) startInitialFetches() {
@@ -326,6 +407,14 @@ func (a *App) tick(now time.Time) {
 		a.view.Lon = geo.NormalizeLon(a.view.Lon + 0.15)
 	}
 
+	if len(a.headlines) > 0 && now.Sub(a.newsTickAt) >= 5*time.Second {
+		a.newsIndex = (a.newsIndex + 1) % len(a.headlines)
+		a.newsTickAt = now
+	}
+	if !a.newsInFlight && !a.opts.Demo && (a.newsFetched.IsZero() || now.Sub(a.newsFetched) >= 10*time.Minute) {
+		a.startNewsFetch(false)
+	}
+
 	if a.boot {
 		a.maybeFinishBoot()
 	}
@@ -421,6 +510,14 @@ func (a *App) frameState() FrameState {
 		Demo:          a.opts.Demo,
 		Paused:        a.paused,
 		LogPath:       a.logPath(),
+		Headlines:     a.headlines,
+		NewsIndex:     a.newsIndex,
+		NewsOverlay:   a.newsOverlay,
+		NewsCursor:    a.newsCursor,
+		NewsInFlight:  a.newsInFlight,
+		NewsError:     a.newsErr,
+		NewsUpdated:   a.newsFetched,
+		NewsSources:   a.newsSources,
 	}
 }
 
@@ -470,6 +567,11 @@ func (a *App) handleKey(key Key) {
 		case key.Rune == 'q':
 			a.quit = true
 		}
+		return
+	}
+
+	if a.newsOverlay {
+		a.handleNewsKey(key)
 		return
 	}
 
@@ -597,6 +699,13 @@ func (a *App) handleKey(key Key) {
 		}
 	case 'c', 'C':
 		a.centreHottest()
+	case 'n', 'N':
+		a.newsOverlay = true
+		a.newsIndex = clampIndex(a.newsIndex, len(a.headlines))
+		a.newsCursor = clampIndex(a.newsCursor, len(a.headlines))
+		if len(a.headlines) == 0 {
+			a.startNewsFetch(true)
+		}
 	case 'g', 'G':
 		a.openPalette("goto ")
 	case '/', ':':
@@ -625,6 +734,59 @@ func (a *App) handleKey(key Key) {
 			a.toggleLayer(index)
 		}
 	}
+}
+
+func (a *App) handleNewsKey(key Key) {
+	switch key.Name {
+	case "esc":
+		a.newsOverlay = false
+	case "up":
+		a.newsCursor = maxInt(0, a.newsCursor-1)
+	case "down":
+		a.newsCursor = minInt(maxInt(0, len(a.headlines)-1), a.newsCursor+1)
+	case "pgup":
+		a.newsCursor = maxInt(0, a.newsCursor-8)
+	case "pgdown":
+		a.newsCursor = minInt(maxInt(0, len(a.headlines)-1), a.newsCursor+8)
+	case "enter":
+		a.openHeadline()
+	case "tab":
+		a.newsOverlay = false
+	default:
+		switch key.Rune {
+		case 'n', 'N', 'q':
+			if key.Rune == 'q' {
+				a.quit = true
+				return
+			}
+			a.newsOverlay = false
+		case 'o', 'O':
+			a.openHeadline()
+		case 'r', 'R':
+			a.startNewsFetch(true)
+			a.setToast("NEWSWIRE REFRESH …", "info")
+		case '?':
+			a.newsOverlay = false
+			a.help = true
+		}
+	}
+}
+
+func (a *App) openHeadline() {
+	if len(a.headlines) == 0 {
+		a.setToast("NO HEADLINES TO OPEN", "warn")
+		return
+	}
+	index := clampIndex(a.newsCursor, len(a.headlines))
+	if a.headlines[index].URL == "" {
+		a.setToast("DEMO HEADLINE — NO EXTERNAL URL", "warn")
+		return
+	}
+	if err := utilities.OpenURL(a.headlines[index].URL); err != nil {
+		a.setToast("OPEN FAILED: "+err.Error(), "error")
+		return
+	}
+	a.setToast("HEADLINE OPENED IN BROWSER", "good")
 }
 
 func (a *App) handleUp(shift bool) {
@@ -907,7 +1069,7 @@ func (a *App) handlePaletteKey(key Key) {
 func (a *App) completePalette() {
 	input := a.paletteInput
 	fields := strings.Fields(input)
-	commands := []string{"goto", "zoom", "layer", "mode", "target", "follow", "refresh", "export", "snapshot", "open", "pause", "resume", "help", "quit"}
+	commands := []string{"goto", "zoom", "layer", "mode", "target", "follow", "refresh", "export", "snapshot", "news", "open", "pause", "resume", "help", "quit"}
 
 	if len(fields) == 0 {
 		a.paletteInput = "goto "
@@ -1112,6 +1274,12 @@ func (a *App) execute(input string) error {
 	case "resume":
 		a.paused = false
 		return nil
+	case "news", "wire":
+		a.newsOverlay = true
+		if len(a.headlines) == 0 {
+			a.startNewsFetch(true)
+		}
+		return nil
 	case "layers":
 		active, healthy := 0, 0
 		for _, layer := range a.layers {
@@ -1222,6 +1390,7 @@ func (a *App) export(path string) error {
 		Demo:      a.opts.Demo,
 		Layers:    a.layers,
 		Signals:   a.wire,
+		Headlines: a.headlines,
 		Selected:  a.selected,
 	}
 	resolved, err := report.Write(path, brief)

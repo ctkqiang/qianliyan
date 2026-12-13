@@ -1,0 +1,122 @@
+image: golang:1.22-bookworm
+
+stages:
+  - lint
+  - test
+  - build
+  - release
+
+variables:
+  CGO_ENABLED: "0"
+  GOFLAGS: "-mod=mod"
+  GIT_DEPTH: "0"
+  GOPATH: "$CI_PROJECT_DIR/.go"
+  GOMODCACHE: "$CI_PROJECT_DIR/.go/pkg/mod"
+  GOCACHE: "$CI_PROJECT_DIR/.go/cache"
+
+default:
+  interruptible: true
+  cache:
+    key:
+      files:
+        - go.mod
+    paths:
+      - .go/pkg/mod/
+      - .go/cache/
+
+before_script:
+  - go version
+  - go env GOOS GOARCH
+  - go mod download
+
+workflow:
+  rules:
+    - if: $CI_PIPELINE_SOURCE == "merge_request_event"
+    - if: $CI_COMMIT_BRANCH && $CI_OPEN_MERGE_REQUESTS
+      when: never
+    - if: $CI_COMMIT_BRANCH
+    - if: $CI_COMMIT_TAG
+
+lint:
+  stage: lint
+  script:
+    - files="$(gofmt -l .)"
+    - if [ -n "$files" ]; then echo "$files"; exit 1; fi
+    - go vet ./...
+
+vuln:
+  stage: lint
+  image: golang:latest
+  script:
+    - go install golang.org/x/vuln/cmd/govulncheck@latest
+    - govulncheck ./...
+
+test:
+  stage: test
+  script:
+    - CGO_ENABLED=1 go test -race -count=1 -timeout 300s -coverprofile=coverage.out ./...
+    - go tool cover -func=coverage.out | tail -1
+    - go tool cover -html=coverage.out -o coverage.html
+  coverage: '/total:\s+\(statements\)\s+([0-9.]+)%/'
+  artifacts:
+    when: always
+    expire_in: 1 week
+    paths:
+      - coverage.out
+      - coverage.html
+
+smoke:
+  stage: test
+  script:
+    - go build -trimpath -o build/qianliyan ./cmd/qianliyan
+    - ./tests/cli_smoke.sh ./build/qianliyan
+  artifacts:
+    when: always
+    expire_in: 3 days
+    paths:
+      - build/qianliyan
+
+build:cross:
+  stage: build
+  script:
+    - version="${CI_COMMIT_TAG:-$CI_COMMIT_SHORT_SHA}"
+    - mkdir -p build
+    - |
+      for target in \
+        darwin/amd64 darwin/arm64 \
+        linux/amd64 linux/arm64 linux/arm \
+        windows/amd64 windows/arm64 \
+        android/arm64 freebsd/amd64; do
+        os="${target%/*}"; arch="${target#*/}"
+        out="build/qianliyan-${os}-${arch}"
+        [ "$os" = "windows" ] && out="${out}.exe"
+        CGO_ENABLED=0 GOOS="$os" GOARCH="$arch" go build -trimpath \
+          -ldflags "-X github.com/ctkqiang/qianliyan/internal/constants.BuildVersion=${version}" \
+          -o "$out" ./cmd/qianliyan
+        ls -lh "$out"
+      done
+    - ls -lh build/qianliyan-*
+  artifacts:
+    expire_in: 1 week
+    paths:
+      - build/qianliyan-*
+
+release:
+  stage: release
+  image: registry.gitlab.com/gitlab-org/release-cli:latest
+  before_script: []
+  needs:
+    - job: build:cross
+      artifacts: true
+  rules:
+    - if: $CI_COMMIT_TAG
+  script:
+    - echo "Publishing QIANLIYAN ${CI_COMMIT_TAG}"
+  release:
+    tag_name: "$CI_COMMIT_TAG"
+    name: "QIANLIYAN $CI_COMMIT_TAG"
+    description: "Terminal ISR console release. See CHANGELOG.md and the build:cross artifacts."
+    assets:
+      links:
+        - name: "Cross-build artifacts"
+          url: "$CI_PROJECT_URL/-/jobs/artifacts/$CI_COMMIT_TAG/download?job=build:cross"
